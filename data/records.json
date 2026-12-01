@@ -147,8 +147,17 @@
     "appraised_value": "76320",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 76320
+      },
+      {
+        "year": "2025",
+        "appraised": 84840
+      }
+    ],
+    "appr_trend": "down",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-11-30T16:57:49Z",
@@ -195,8 +204,17 @@
     "appraised_value": "138630",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 138630
+      },
+      {
+        "year": "2025",
+        "appraised": 149270
+      }
+    ],
+    "appr_trend": "down",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-11-30T16:57:51Z",
@@ -300,8 +318,17 @@
     "appraised_value": "163120",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 163120
+      },
+      {
+        "year": "2025",
+        "appraised": 185650
+      }
+    ],
+    "appr_trend": "down",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-11-30T16:57:54Z",
@@ -348,8 +375,17 @@
     "appraised_value": "76270",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 76270
+      },
+      {
+        "year": "2025",
+        "appraised": 194400
+      }
+    ],
+    "appr_trend": "down",
     "on_market": false,
     "on_market_status": "SOLD",
     "on_market_checked_at": "2026-11-30T16:57:55Z",
@@ -458,8 +494,17 @@
     "appraised_value": "39680",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 39680
+      },
+      {
+        "year": "2025",
+        "appraised": 39680
+      }
+    ],
+    "appr_trend": "flat",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-11-30T16:57:58Z",
@@ -625,8 +670,17 @@
     "appraised_value": "28840",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 28840
+      },
+      {
+        "year": "2025",
+        "appraised": 28840
+      }
+    ],
+    "appr_trend": "flat",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-11-30T16:58:01Z",
@@ -731,8 +785,17 @@
     "appraised_value": "16320",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 16320
+      },
+      {
+        "year": "2025",
+        "appraised": 16320
+      }
+    ],
+    "appr_trend": "flat",
     "on_market_checked_at": "2026-11-09T04:09:25Z",
     "stacked": false,
     "score": 10,
@@ -13404,8 +13467,17 @@
     "prop_id": "1394542",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 178708
+      },
+      {
+        "year": "2025",
+        "appraised": 184312
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "178708",
     "annual_taxes": "",
     "land_value": "",
@@ -15692,8 +15764,17 @@
     "prop_id": "386642",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 313400
+      },
+      {
+        "year": "2025",
+        "appraised": 313400
+      }
+    ],
+    "appr_trend": "flat",
     "appraised_value": "313400",
     "annual_taxes": "",
     "land_value": "",
@@ -16871,8 +16952,17 @@
     "prop_id": "509932",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 162650
+      },
+      {
+        "year": "2025",
+        "appraised": 167270
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "162650",
     "annual_taxes": "",
     "land_value": "",
@@ -16988,8 +17078,17 @@
     "prop_id": "488400",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 236130
+      },
+      {
+        "year": "2025",
+        "appraised": 236130
+      }
+    ],
+    "appr_trend": "flat",
     "appraised_value": "236130",
     "annual_taxes": "",
     "land_value": "",
@@ -17507,8 +17606,17 @@
     "prop_id": "383508",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 164060
+      },
+      {
+        "year": "2025",
+        "appraised": 189550
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "164060",
     "annual_taxes": "",
     "land_value": "",
@@ -18689,8 +18797,17 @@
     "prop_id": "638013",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 614020
+      },
+      {
+        "year": "2025",
+        "appraised": 614020
+      }
+    ],
+    "appr_trend": "flat",
     "appraised_value": "614020",
     "annual_taxes": "",
     "land_value": "",
@@ -19158,8 +19275,17 @@
     "prop_id": "389377",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 176870
+      },
+      {
+        "year": "2025",
+        "appraised": 178270
+      }
+    ],
+    "appr_trend": "flat",
     "appraised_value": "176870",
     "annual_taxes": "",
     "land_value": "",
@@ -19210,8 +19336,17 @@
     "prop_id": "484548",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 182720
+      },
+      {
+        "year": "2025",
+        "appraised": 182720
+      }
+    ],
+    "appr_trend": "flat",
     "appraised_value": "182720",
     "annual_taxes": "",
     "land_value": "",
@@ -19595,7 +19730,7 @@
     "arv_fetched_at": "2026-10-24T18:00:50Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:30Z",
+    "on_market_checked_at": "2026-12-01T09:31:02Z",
     "arv_sqft": 1313,
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-10-25T16:35:27.834Z",
@@ -19660,7 +19795,7 @@
     "arv_fetched_at": "2026-10-24T18:00:53Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:32Z",
+    "on_market_checked_at": "2026-12-01T09:31:04Z",
     "arv_sqft": 4014,
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-10-25T16:39:51.115Z",
@@ -19725,7 +19860,7 @@
     "arv_fetched_at": "2026-10-24T18:00:55Z",
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-11-23T03:38:33Z",
+    "on_market_checked_at": "2026-12-01T09:31:06Z",
     "arv_sqft": 2397
   },
   {
@@ -19787,7 +19922,7 @@
     "arv_fetched_at": "2026-10-24T18:00:57Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:35Z",
+    "on_market_checked_at": "2026-12-01T09:31:08Z",
     "arv_sqft": 1080
   },
   {
@@ -19899,7 +20034,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:37Z",
+    "on_market_checked_at": "2026-12-01T09:31:10Z",
     "arv_estimate": 545000,
     "arv_status": "SOLD",
     "arv_sqft": 3211,
@@ -19961,7 +20096,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:38Z",
+    "on_market_checked_at": "2026-12-01T09:31:12Z",
     "arv_estimate": 223336,
     "arv_status": "SOLD",
     "arv_sqft": 1625,
@@ -20022,7 +20157,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:39Z",
+    "on_market_checked_at": "2026-12-01T09:31:13Z",
     "arv_estimate": 413700,
     "arv_status": "SOLD",
     "arv_sqft": 2435,
@@ -20087,7 +20222,7 @@
     "arv_estimate": 178210,
     "arv_status": "APPRAISED_FALLBACK",
     "arv_fetched_at": "2026-10-16T14:14:33Z",
-    "on_market_checked_at": "2026-11-23T03:38:41Z",
+    "on_market_checked_at": "2026-12-01T09:31:15Z",
     "on_market": true,
     "on_market_status": "FOR_SALE"
   },
@@ -20150,7 +20285,7 @@
     "arv_fetched_at": "2026-10-16T18:49:29Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:42Z",
+    "on_market_checked_at": "2026-12-01T09:31:17Z",
     "arv_sqft": 1247
   },
   {
@@ -20212,7 +20347,7 @@
     "arv_fetched_at": "2026-10-16T18:49:39Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T03:38:44Z",
+    "on_market_checked_at": "2026-12-01T09:31:20Z",
     "arv_sqft": 2192
   },
   {
@@ -20273,7 +20408,7 @@
     "arv_fetched_at": "2026-10-16T18:49:42Z",
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-11-23T16:10:17Z",
+    "on_market_checked_at": "2026-12-01T09:31:21Z",
     "arv_sqft": 2758
   },
   {
@@ -20388,7 +20523,7 @@
     "days_until_sale": 0,
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-23T16:10:18Z",
+    "on_market_checked_at": "2026-12-01T09:31:23Z",
     "arv_estimate": 228000,
     "arv_status": "SOLD",
     "arv_sqft": 1964,
@@ -21264,7 +21399,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-24T04:58:17Z",
+    "on_market_checked_at": "2026-12-01T09:31:24Z",
     "arv_estimate": 163150,
     "arv_status": "SOLD",
     "arv_sqft": 1099,
@@ -21324,7 +21459,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-24T04:58:18Z",
+    "on_market_checked_at": "2026-12-01T09:31:26Z",
     "arv_estimate": 170000,
     "arv_status": "SOLD",
     "arv_sqft": 1152,
@@ -21384,7 +21519,7 @@
     "land_value": "",
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-11-24T01:40:55Z",
+    "on_market_checked_at": "2026-12-01T09:31:27Z",
     "arv_estimate": 853000,
     "arv_status": "SOLD",
     "arv_sqft": 2693,
@@ -22431,8 +22566,17 @@
     "prop_id": "629575",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 275380
+      },
+      {
+        "year": "2025",
+        "appraised": 284250
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "275380",
     "annual_taxes": "",
     "land_value": "",
@@ -23711,8 +23855,17 @@
     "prop_id": "119831",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 569930
+      },
+      {
+        "year": "2025",
+        "appraised": 535720
+      }
+    ],
+    "appr_trend": "up",
     "appraised_value": "569930",
     "annual_taxes": "",
     "land_value": "",
@@ -39853,8 +40006,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": ""
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 75000
+      },
+      {
+        "year": "2025",
+        "appraised": 75000
+      }
+    ],
+    "appr_trend": "flat"
   },
   {
     "doc_number": "VBP-3023-ROOSEVELT-AVE-78214",
