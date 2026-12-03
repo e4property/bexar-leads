@@ -1223,6 +1223,73 @@ def fetch_code_enforcement(known_docs):
     return new_leads
 
 
+def _ce_addr_key(address, zipcode):
+    """House number + first street word + ZIP, so 'DR' vs 'DRIVE' suffix differences still match."""
+    toks = re.sub(r"[^A-Z0-9 ]", " ", (address or "").upper()).split()
+    if len(toks) < 2 or not toks[0].isdigit():
+        return ""
+    return f"{toks[0]}|{toks[1]}|{(zipcode or '')[:5]}"
+
+
+def load_ce_leads(prev_records):
+    """Read data/ce_leads.json (built on the user's PC by ce_local.py, because the City's 311 data
+    service blocks GitHub's servers). New addresses become CE leads. Addresses that are already
+    foreclosure/tax/appointment/vacant leads get the violations attached instead of a duplicate.
+    Existing CE records are updated in place so their owner lookups are kept.
+    Returns the list of NEW CE records to add."""
+    path = Path("data/ce_leads.json")
+    if not path.exists():
+        log.info("CE leads: data/ce_leads.json not present, skipping")
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e:
+        log.warning(f"CE leads: could not read data/ce_leads.json ({e})")
+        return []
+    leads = data.get("leads", [])
+    # drop the two junk rows an old scraper wrote ("HOUSE #", "HOLD CTRL KEY FOR")
+    junk = [r for r in prev_records if str(r.get("doc_number", "")).startswith("CE-Step")]
+    for r in junk:
+        prev_records.remove(r)
+    by_doc = {r.get("doc_number"): r for r in prev_records}
+    by_addr = {}
+    for r in prev_records:
+        if r.get("type") == "CE":
+            continue
+        k = _ce_addr_key(r.get("address"), r.get("zip"))
+        if k:
+            by_addr.setdefault(k, []).append(r)
+    ce_fields = ("ce_case_id", "ce_category", "ce_cat_label", "ce_status", "ce_reason", "ce_count",
+                 "ce_open_count", "ce_viol_types", "ce_district", "opened_date")
+    new_recs, updated, stacked = [], 0, 0
+    for lead in leads:
+        k = _ce_addr_key(lead.get("address"), lead.get("zip"))
+        if lead["doc_number"] in by_doc:
+            tgt = by_doc[lead["doc_number"]]
+            for f in ce_fields + ("flags", "score", "date_recorded"):
+                tgt[f] = lead[f]
+            updated += 1
+            continue
+        if k and k in by_addr:
+            for tgt in by_addr[k]:
+                if tgt.get("type") == "VBP":
+                    continue   # VBP leads already carry their own per-address violation data
+                for f in ce_fields:
+                    tgt[f] = lead[f]
+                fl = tgt.setdefault("flags", [])
+                for extra in ("CODE VIOLATIONS", "DANGEROUS PREMISES") if "DANGEROUS PREMISES" in lead["flags"] else ("CODE VIOLATIONS",):
+                    if extra not in fl:
+                        fl.append(extra)
+                stacked += 1
+            continue
+        rec = dict(lead)
+        rec["is_new"] = True
+        rec["run_ts"] = RUN_TIMESTAMP
+        new_recs.append(rec)
+    log.info(f"CE leads: {len(new_recs)} new, {updated} refreshed, {stacked} attached to existing leads")
+    return new_recs
+
+
 # ── ARCGIS BACKFILL (weekly) ──────────────────────────────────────────────────
 def fetch_arcgis_backfill(known_docs):
     log.info("ArcGIS weekly backfill starting...")
@@ -3189,8 +3256,13 @@ if __name__ == "__main__":
     except Exception as e:
         log.warning(f"Tax-sale layer error (non-fatal): {e}")
 
-    # ── Step 3: Code Enforcement — disabled (bulk CE API blocked from GH Actions)
+    # ── Step 3: Code Enforcement — the City's 311 data blocks GH Actions, so the user's PC
+    # builds data/ce_leads.json (scraper/ce_local.py) and this step just reads it.
     ce_records = []
+    try:
+        ce_records = load_ce_leads(prev_records)
+    except Exception as e:
+        log.warning(f"CE leads step error (non-fatal): {e}")
 
     # ── Step 4: Merge ─────────────────────────────────────────────────────────
     for r in prev_records:
@@ -3245,6 +3317,13 @@ if __name__ == "__main__":
 
     # ── Step 6: Owner enrichment ──────────────────────────────────────────────
     records = enrich_owners(records)
+
+    # Code-enforcement leads whose owner of record is a government body are not seller leads.
+    _before_ce = len(records)
+    records = [r for r in records
+               if not (r.get("type") == "CE" and GOV_OWNER_RE.search((r.get("owner") or "").upper()))]
+    if len(records) != _before_ce:
+        log.info(f"Dropped {_before_ce - len(records)} CE leads owned by government entities")
 
     # 2026-11-08: tax-sale records whose owner of record is a government/taxing
     # entity (property already struck off) are not seller leads -- drop them.
