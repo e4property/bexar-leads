@@ -2364,6 +2364,9 @@ def enrich_owners(records):
     missing = [r for r in records
                if not r.get("owner")
                and r.get("address", "").strip().upper() not in ("", "N/A", "NA")]
+    # Code-enforcement leads go first: the 10-minute budget only gets through ~170 lookups per run
+    # and hundreds of older blank-owner rows were crowding the new ones out.
+    missing.sort(key=lambda r: 0 if r.get("type") == "CE" else 1)
     log.info(f"Owner enrichment: {len(missing)} records need lookup")
     found = 0
 
