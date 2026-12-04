@@ -3206,7 +3206,8 @@ def days_until_sale(sale_date_str):
 # (pagination off-by-one, stale/template row) that hasn't been found
 # yet. Blocklisting as an immediate stopgap so it stops reaching the
 # live dashboard while the real root cause is still open.
-KNOWN_BAD_DOC_NUMBERS = {"20261000205"}
+# 2026-12-04: 3 stale Aug arcgis leads (no sale date, not on county list) removed by user.
+KNOWN_BAD_DOC_NUMBERS = {"20261000205", "20260800251", "20260800346", "20260800355"}
 
 
 # ── DASHBOARD ─────────────────────────────────────────────────────────────────
