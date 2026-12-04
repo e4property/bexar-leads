@@ -2364,9 +2364,11 @@ def enrich_owners(records):
     missing = [r for r in records
                if not r.get("owner")
                and r.get("address", "").strip().upper() not in ("", "N/A", "NA")]
-    # Code-enforcement leads go first: the 10-minute budget only gets through ~170 lookups per run
-    # and hundreds of older blank-owner rows were crowding the new ones out.
-    missing.sort(key=lambda r: 0 if r.get("type") == "CE" else 1)
+    # Foreclosure / tax / appointment leads ALWAYS go first, newest first; code-enforcement leads
+    # (hundreds of rows, many slow misses) only use whatever budget is left. 12/3's version put CE
+    # first and starved the real foreclosure leads of owner/appraisal data (fixed 12/4).
+    missing.sort(key=lambda r: (1 if r.get("type") == "CE" else 0,
+                                -(int(re.sub(r"\D", "", r.get("run_ts") or "") or 0))))
     log.info(f"Owner enrichment: {len(missing)} records need lookup")
     found = 0
 
