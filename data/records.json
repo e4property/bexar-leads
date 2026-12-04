@@ -65436,7 +65436,7 @@
   {
     "type": "NOF",
     "address": "674 LYNX MOUNTAIN",
-    "owner": "",
+    "owner": "CHOCTAW AMERICAN INSURANCE INC",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65453,7 +65453,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-10-20T22:53:35Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65464,7 +65463,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "742633",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65478,12 +65477,15 @@
     "arv_fetched_at": "2026-10-20T23:11:38Z",
     "stacked": false,
     "score": 4,
-    "days_until_sale": 31
+    "days_until_sale": 31,
+    "appraised_value": "258990",
+    "annual_taxes": "",
+    "land_value": ""
   },
   {
     "type": "NOF",
     "address": "6423 BEECH TRL DR",
-    "owner": "",
+    "owner": "RODRIGUEZ BENACIO E",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65500,7 +65502,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-10-15T22:50:42Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65511,7 +65512,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "320956",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65519,12 +65520,15 @@
     "on_market_checked_at": "2026-10-15T23:14:41Z",
     "stacked": false,
     "score": 4,
-    "days_until_sale": 31
+    "days_until_sale": 31,
+    "appraised_value": "239170",
+    "annual_taxes": "",
+    "land_value": ""
   },
   {
     "type": "NOF",
     "address": "6526 BENWOOD CREST",
-    "owner": "",
+    "owner": "VILLARREAL DEBORAH",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65541,7 +65545,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-10-15T17:54:06Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65552,7 +65555,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "1041618",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65570,12 +65573,15 @@
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-10-15T20:12:33.869Z",
     "ghl_id": "ayY1R7RzI6MabnbToE08",
-    "dash_has_phone": true
+    "dash_has_phone": true,
+    "appraised_value": "228560",
+    "annual_taxes": "",
+    "land_value": ""
   },
   {
     "type": "NOF",
     "address": "3615 SOUTH PINE STREET",
-    "owner": "",
+    "owner": "PALACIOS OSCAR L & PATRICIA",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65592,7 +65598,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-10-13T20:27:29Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65603,7 +65608,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "441040",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65611,12 +65616,15 @@
     "stacked": false,
     "score": 4,
     "days_until_sale": 31,
-    "on_market_checked_at": "2026-10-13T23:58:47Z"
+    "on_market_checked_at": "2026-10-13T23:58:47Z",
+    "appraised_value": "165950",
+    "annual_taxes": "",
+    "land_value": ""
   },
   {
     "type": "NOF",
     "address": "2523 WILDERNESS HILL",
-    "owner": "",
+    "owner": "HAMILTON PAUL STEPHEN",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65633,7 +65641,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-10-01T15:49:23Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65644,7 +65651,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "635620",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65658,7 +65665,10 @@
     "arv_estimate": 386848,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1923,
-    "arv_fetched_at": "2026-10-01T23:58:40Z"
+    "arv_fetched_at": "2026-10-01T23:58:40Z",
+    "appraised_value": "392740",
+    "annual_taxes": "",
+    "land_value": ""
   },
   {
     "doc_number": "CE-5A0AFB3C7A",

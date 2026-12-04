@@ -2210,8 +2210,11 @@ def lookup_owner(address, zipcode=""):
     # miss. Search house number + first street word, then accept a candidate ONLY when every later
     # street word matches or is a county-style abbreviation of ours, and exactly one property fits.
     def _abbr_ok(ours, theirs):
-        return ours == theirs or (len(theirs) >= 2 and theirs[0] == ours[0] and len(theirs) < len(ours)
-                                  and _subseq(theirs, ours))
+        if ours == theirs:
+            return True
+        short, long_ = (theirs, ours) if len(theirs) < len(ours) else (ours, theirs)
+        # either side may be the abbreviation (county "CRST" for our "CREST", or our "TRL" for county "TRAIL")
+        return len(short) >= 2 and short[0] == long_[0] and _subseq(short, long_)
 
     def _subseq(small, big):
         it = iter(big)
