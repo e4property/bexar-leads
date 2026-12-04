@@ -65434,7 +65434,7 @@
   {
     "type": "NOF",
     "address": "1423 GOLD CANYON",
-    "owner": "",
+    "owner": "WILBURN EARL THOMAS & INGER THOMAS",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65451,7 +65451,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-03T19:37:20Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65470,7 +65469,8 @@
     "stacked": false,
     "score": 4,
     "days_until_sale": 31,
-    "on_market_checked_at": "2026-12-04T18:59:58Z"
+    "on_market_checked_at": "2026-12-04T18:59:58Z",
+    "owner_source": "notice of foreclosure (borrower on deed of trust)"
   },
   {
     "type": "NOF",
@@ -65516,7 +65516,7 @@
   {
     "type": "NOF",
     "address": "410 SW LOOP",
-    "owner": "",
+    "owner": "PEARSALL ROAD LLC",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65533,7 +65533,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-11-24T20:30:44Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65552,7 +65551,8 @@
     "on_market_checked_at": "2026-11-24T20:52:04Z",
     "stacked": false,
     "score": 4,
-    "days_until_sale": 31
+    "days_until_sale": 31,
+    "owner_source": "notice of foreclosure (borrower on deed of trust)"
   },
   {
     "type": "NOF",
