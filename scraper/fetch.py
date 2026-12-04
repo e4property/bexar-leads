@@ -2204,6 +2204,49 @@ def lookup_owner(address, zipcode=""):
         if res:
             return build_result(res, owner, "hgo_unquoted_strict_directional")
 
+    # 12/4 LAST-RESORT stage (only reached when every stage above found nothing, so it cannot change
+    # any lead that already resolves): the county abbreviates street names ("BENWOOD CRST",
+    # "WILDERNESS HL", "LYNX MTN", "BRAES COR", "FOREST BRG"), which the phrase searches above
+    # miss. Search house number + first street word, then accept a candidate ONLY when every later
+    # street word matches or is a county-style abbreviation of ours, and exactly one property fits.
+    def _abbr_ok(ours, theirs):
+        return ours == theirs or (len(theirs) >= 2 and theirs[0] == ours[0] and len(theirs) < len(ours)
+                                  and _subseq(theirs, ours))
+
+    def _subseq(small, big):
+        it = iter(big)
+        return all(ch in it for ch in small)
+
+    first_words = [words[0]]
+    if words[0] in ("SOUTH", "NORTH", "EAST", "WEST") and len(words) > 1:
+        first_words = [words[0][0] + " " + words[1], words[0]]
+    try:
+      for fw in first_words:
+        params = urllib.parse.urlencode({"searchText": f'"{num} {fw}"', "skip": 0, "take": 25})
+        results = fetch_json(f"{HGO_SEARCH_URL}?{params}", retries=1, timeout=20)
+        want = words[1:] if fw == words[0] else words[2:]
+        fits = []
+        for res in results or []:
+            if res.get("PropertyTypeCodeOnly") != "R" or not (res.get("OwnerFullName") or "").strip():
+                continue
+            st = normalize((res.get("SitusAddress") or "").replace("\r", " ").replace("\n", " ")).split()
+            if not st or st[0] != num:
+                continue
+            core = st[1:]
+            fwtok = fw.split()
+            if core[:len(fwtok)] != fwtok:
+                continue
+            rest = core[len(fwtok):]
+            # drop the county's own city words / zip / suffix tail by only comparing as many tokens as we have
+            if want and len(rest) >= len(want) and all(_abbr_ok(o, t) for o, t in zip(want, rest[:len(want)])):
+                fits.append(res)
+            elif not want and len(rest) >= 0:
+                fits.append(res)
+        if len(fits) == 1:
+            return build_result(fits[0], fits[0]["OwnerFullName"].strip(), "hgo_abbrev")
+    except Exception as e:   # never let this extra stage break a lookup that would otherwise just return blank
+        log.debug(f"hgo_abbrev stage error for {address}: {e}")
+
     return {}
 
 
