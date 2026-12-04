@@ -2367,7 +2367,15 @@ def enrich_owners(records):
     # Foreclosure / tax / appointment leads ALWAYS go first, newest first; code-enforcement leads
     # (hundreds of rows, many slow misses) only use whatever budget is left. 12/3's version put CE
     # first and starved the real foreclosure leads of owner/appraisal data (fixed 12/4).
+    # Auctions already past go to the very back: purge_past_auctions removes them right after this
+    # step, so spending lookups on them starves the live leads (found 12/4).
+    def _sale_passed(r):
+        try:
+            return datetime.strptime((r.get("sale_date") or "").strip(), "%m/%d/%Y").date() < datetime.now().date()
+        except Exception:
+            return False
     missing.sort(key=lambda r: (1 if r.get("type") == "CE" else 0,
+                                1 if _sale_passed(r) else 0,
                                 -(int(re.sub(r"\D", "", r.get("run_ts") or "") or 0))))
     log.info(f"Owner enrichment: {len(missing)} records need lookup")
     found = 0
