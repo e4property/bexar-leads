@@ -65761,8 +65761,8 @@
   },
   {
     "type": "NOF",
-    "address": "HILLTOP PEAKS",
-    "owner": "",
+    "address": "23027 HILLTOP PEAKS",
+    "owner": "VILLEGAS ABEL",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65779,7 +65779,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-01T22:05:01Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65790,7 +65789,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "177749",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65798,12 +65797,14 @@
     "on_market_checked_at": "2026-12-01T22:24:17Z",
     "stacked": false,
     "score": 4,
-    "days_until_sale": 31
+    "days_until_sale": 31,
+    "appraised_value": "65510",
+    "owner_source": "county clerk foreclosure list address + county appraisal record"
   },
   {
     "type": "NOF",
-    "address": "119335 PELICAN PASS",
-    "owner": "",
+    "address": "11935 PELICAN PASS",
+    "owner": "FLORES ADRIAN",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65820,7 +65821,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-11-23T15:48:13Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -65831,7 +65831,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "1285391",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65843,7 +65843,9 @@
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-11-23T18:01:45.782Z",
     "ghl_id": "oaSmm85RVvGbMVFMjaDg",
-    "dash_has_phone": true
+    "dash_has_phone": true,
+    "appraised_value": "211450",
+    "owner_source": "county clerk foreclosure list address + county appraisal record"
   },
   {
     "type": "NOF",
@@ -65889,7 +65891,7 @@
   {
     "type": "NOF",
     "address": "13815 US HWY 87 S",
-    "owner": "",
+    "owner": "BOND THOMAS C",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -65906,8 +65908,8 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-11-05T21:17:20Z",
     "flags": [
-      "NO OWNER",
-      "HAS SALE DATE"
+      "HAS SALE DATE",
+      "VERIFY OWNER"
     ],
     "source": "publicsearch",
     "lender": "",
@@ -65917,7 +65919,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "329756",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -65925,7 +65927,9 @@
     "stacked": false,
     "score": 4,
     "days_until_sale": 31,
-    "on_market_checked_at": "2026-11-06T00:57:58Z"
+    "on_market_checked_at": "2026-11-06T00:57:58Z",
+    "appraised_value": "252730",
+    "owner_source": "county clerk foreclosure list address + county appraisal record"
   },
   {
     "type": "NOF",
@@ -66017,8 +66021,8 @@
   },
   {
     "type": "NOF",
-    "address": "N/A",
-    "owner": "",
+    "address": "12728 CYGNUS",
+    "owner": "COLLINS DWAYNE JR",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -66027,15 +66031,14 @@
     "ps_doc_id": "",
     "year": "2026",
     "month": "10",
-    "city": "",
-    "zip": "",
+    "city": "SAN ANTONIO",
+    "zip": "78245",
     "school_dist": "",
     "date_filed": "10/2026",
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "run_ts": "2026-10-22T22:55:00Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -66046,7 +66049,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "1325182",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -66054,12 +66057,14 @@
     "on_market_checked_at": "2026-10-22T23:11:37Z",
     "stacked": false,
     "score": 4,
-    "days_until_sale": 31
+    "days_until_sale": 31,
+    "appraised_value": "294610",
+    "owner_source": "county clerk foreclosure list address + county appraisal record"
   },
   {
     "type": "NOF",
-    "address": "N/A",
-    "owner": "",
+    "address": "9723 AUTUMN HOLW",
+    "owner": "FELICIANO RAFAEL & NATUSHA",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -66068,15 +66073,14 @@
     "ps_doc_id": "",
     "year": "2026",
     "month": "10",
-    "city": "",
-    "zip": "",
+    "city": "CONVERSE",
+    "zip": "78109",
     "school_dist": "",
     "date_filed": "10/2026",
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "run_ts": "2026-10-22T22:55:00Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -66087,7 +66091,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "312164",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -66095,7 +66099,9 @@
     "on_market_checked_at": "2026-10-22T23:11:38Z",
     "stacked": false,
     "score": 4,
-    "days_until_sale": 31
+    "days_until_sale": 31,
+    "appraised_value": "310460",
+    "owner_source": "county clerk foreclosure list address + county appraisal record"
   },
   {
     "type": "NOF",
