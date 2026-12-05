@@ -1721,31 +1721,44 @@ def goto_doc_by_docnumber(driver, doc_number, timeout=20):
     # 2026-12-01 (re-derive fresh values from the site's own Advanced
     # Search UI with department=Foreclosures selected, doc number blank).
     doc_json = urllib.parse.quote(f'["{doc_number}"]')
-    url = (
-        f"{PUBLICSEARCH_BASE}/results?department=FC"
-        f"&documentNumberRange={doc_json}"
-        f"&instrumentDateRange=20000404%2C20261201"
-        f"&searchType=advancedSearch"
-    )
+    # 2026-12-04: the end bound was hard-coded to 20261201 and went stale on
+    # 12/1 -- any notice with an instrument date after it returned "No
+    # Results" (loan/lender OCR silently skipped for every December filing).
+    # Live-verified 12/3-12/4 that the site's own auto-fill is now 20270301
+    # (first of month, 3 months ahead). Same brittleness applies, so the
+    # end bound is computed that way (+3 months, then +4 months, then the
+    # verified literal) and the next candidate is only tried on a genuine
+    # "No Results" page -- never on a timeout/other error.
+    _t = datetime.now()
+    def _first_of_month_plus(n):
+        m = _t.month - 1 + n
+        return f"{_t.year + m // 12}{m % 12 + 1:02d}01"
+    _ends = []
+    for _e in (_first_of_month_plus(3), _first_of_month_plus(4), "20270301"):
+        if _e not in _ends:
+            _ends.append(_e)
 
     try:
         driver.set_page_load_timeout(timeout)
-        driver.get(url)
-        # v28.42: same fix as search_and_ocr_referenced_doc -- a genuine
-        # "No Results" page renders its own <h1> with a hashed CSS-in-JS
-        # class, never a stable one, so a plain "table tr td" wait spins
-        # the full timeout on every zero-match lookup. XPath text match
-        # catches it either way -- live-verified 2026-08-23 (interactive,
-        # non-headless) this is why goto_doc_by_docnumber never moved off
-        # 0/100 even after the date-range fix.
-        WebDriverWait(driver, timeout).until(
-            EC.presence_of_element_located(
-                (By.XPATH, "//table//tr/td | //h1[contains(text(),'No Results')]")
+        for _i, _end in enumerate(_ends):
+            url = (
+                f"{PUBLICSEARCH_BASE}/results?department=FC"
+                f"&documentNumberRange={doc_json}"
+                f"&instrumentDateRange=20000404%2C{_end}"
+                f"&searchType=advancedSearch"
             )
-        )
-        if driver.find_elements(By.XPATH, "//h1[contains(text(),'No Results')]"):
-            log.info(f"  goto_doc_by_docnumber: no results for {doc_number}")
-            return False
+            driver.get(url)
+            WebDriverWait(driver, timeout).until(
+                EC.presence_of_element_located(
+                    (By.XPATH, "//table//tr/td | //h1[contains(text(),'No Results')]")
+                )
+            )
+            if driver.find_elements(By.XPATH, "//h1[contains(text(),'No Results')]"):
+                if _i < len(_ends) - 1:
+                    continue
+                log.info(f"  goto_doc_by_docnumber: no results for {doc_number}")
+                return False
+            break
         time.sleep(1)
 
         row = driver.find_element(By.CSS_SELECTOR, "table tbody tr")
