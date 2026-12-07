@@ -6,7 +6,7 @@
     "mail_addr": "5157 BLANCO RD BLD SAN ANTONIO, TX 78216-7005",
     "absentee": true,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100154",
     "ps_doc_id": "",
     "year": "2026",
@@ -21,7 +21,6 @@
     "flags": [
       "ABSENTEE",
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -62,7 +61,7 @@
     "mail_addr": "11610 VANCE JACKSON RD APT 866 SAN ANTONIO, TX 78230-1834",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100143",
     "ps_doc_id": "",
     "year": "2026",
@@ -75,7 +74,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON",
       "LONG HELD"
@@ -123,7 +121,7 @@
     "mail_addr": "5157 BLANCO RD BLDG B SAN ANTONIO, TX 78216-7005",
     "absentee": true,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100155",
     "ps_doc_id": "",
     "year": "2026",
@@ -138,7 +136,6 @@
     "flags": [
       "ABSENTEE",
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -185,7 +182,7 @@
     "mail_addr": "8030 BROADWAY ST APT 202A SAN ANTONIO, TX 78209-8004",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100153",
     "ps_doc_id": "",
     "year": "2026",
@@ -198,7 +195,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON",
       "LONG HELD"
@@ -240,7 +236,7 @@
     "mail_addr": "4119 MEDICAL DRIVE 304D SAN ANTONIO, TX 78229",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100156",
     "ps_doc_id": "",
     "year": "2026",
@@ -253,7 +249,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -300,7 +295,7 @@
     "mail_addr": "11610 VANCE JACKSON RD APT 630 SAN ANTONIO, TX 78230-1833",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100141",
     "ps_doc_id": "",
     "year": "2026",
@@ -313,7 +308,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON",
       "LONG HELD"
@@ -9481,7 +9475,7 @@
     "mail_addr": "1502 SARAZEN CT LAREDO, TX 78045-7543",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100148",
     "ps_doc_id": "",
     "year": "2026",
@@ -9495,9 +9489,9 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE",
-      "AUCTION SOON"
+      "AUCTION SOON",
+      "LONG HELD"
     ],
     "source": "publicsearch",
     "lender": "",
@@ -9505,10 +9499,10 @@
     "loan_date": "",
     "trustee": "",
     "sale_date_arcgis": "",
-    "tenure_years": null,
-    "tenure_score_bonus": 0,
+    "tenure_years": 15,
+    "tenure_score_bonus": 25,
     "prop_id": "641846",
-    "deed_date": "",
+    "deed_date": "11/3/2011",
     "last_sale_amt": "",
     "appr_history": [
       {
@@ -9532,7 +9526,7 @@
     "arv_sqft": 916,
     "arv_fetched_at": "2026-12-07T15:12:14Z",
     "stacked": false,
-    "score": 9,
+    "score": 10,
     "days_until_sale": 28
   },
   {
@@ -9542,7 +9536,7 @@
     "mail_addr": "110 OAKHURST PL SAN ANTONIO, TX 78209",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100152",
     "ps_doc_id": "",
     "year": "2026",
@@ -9556,7 +9550,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -12834,7 +12827,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100149",
     "ps_doc_id": "",
     "year": "2026",
@@ -12848,7 +12841,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -12895,7 +12887,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100150",
     "ps_doc_id": "",
     "year": "2026",
@@ -12909,7 +12901,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -12956,7 +12947,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100144",
     "ps_doc_id": "",
     "year": "2026",
@@ -12970,7 +12961,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -13017,7 +13007,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100147",
     "ps_doc_id": "",
     "year": "2026",
@@ -13031,7 +13021,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -13078,7 +13067,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100145",
     "ps_doc_id": "",
     "year": "2026",
@@ -13092,7 +13081,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -13139,7 +13127,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100146",
     "ps_doc_id": "",
     "year": "2026",
@@ -13153,7 +13141,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -13200,7 +13187,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100142",
     "ps_doc_id": "",
     "year": "2026",
@@ -13214,7 +13201,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -13261,7 +13247,7 @@
     "mail_addr": "11610 VANCE JACKSON RD #209 SAN ANTONIO, TX 78230",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270100151",
     "ps_doc_id": "",
     "year": "2026",
@@ -13275,7 +13261,6 @@
     "run_ts": "2026-12-07T14:47:25Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE",
       "AUCTION SOON"
     ],
@@ -28184,6 +28169,238 @@
     "appr_trend": "flat"
   },
   {
+    "doc_number": "20260226195",
+    "ps_doc_id": "",
+    "type": "APPT",
+    "source": "publicsearch",
+    "county": "bexar",
+    "owner": "Us Bank National Association",
+    "address": "5105 CRESTWOOD HILL DR",
+    "city": "SAN ANTONIO",
+    "zip": "78244",
+    "date_filed": "11/2026",
+    "month": "11",
+    "year": "2026",
+    "sale_date": "",
+    "is_new": false,
+    "run_ts": "2026-11-24T22:14:28Z",
+    "score": 10,
+    "flags": [
+      "DUPLICATE"
+    ],
+    "absentee": false,
+    "duplicate": true,
+    "days_until_sale": null,
+    "loan_amount": "",
+    "loan_date": "",
+    "lender": "",
+    "trustee": "",
+    "appraised_value": "220040",
+    "annual_taxes": "",
+    "mail_addr": "5105 CRESTWOOD HILL DRIVE SAN ANTONIO, TX 78244",
+    "prop_id": "319771.0",
+    "land_value": "",
+    "improvement_value": "",
+    "stacked": false,
+    "ce_violations": false,
+    "deed_date": "11/29/2021",
+    "last_sale_amt": "",
+    "tenure_years": 5,
+    "tenure_score_bonus": 5,
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 220040
+      },
+      {
+        "year": "2025",
+        "appraised": 231200
+      }
+    ],
+    "appr_trend": "down",
+    "on_market": false,
+    "on_market_status": "OFF_MARKET",
+    "on_market_checked_at": "2026-11-25T00:03:20Z",
+    "arv_estimate": 227200,
+    "arv_status": "OFF_MARKET",
+    "arv_sqft": 1877,
+    "arv_fetched_at": "2026-11-25T00:03:20Z",
+    "appt_converted": false,
+    "appt_stale": false,
+    "ghl_pushed": true,
+    "ghl_pushed_at": "2026-06-16T23:02:07.689Z",
+    "ghl_id": "DrF8ScOMzOiooJ9kPPg6"
+  },
+  {
+    "doc_number": "20260224864",
+    "ps_doc_id": "",
+    "type": "APPT",
+    "source": "publicsearch",
+    "county": "bexar",
+    "owner": "Lopez Markus",
+    "address": "20 CAMPDEN CIR \r\nSAN ANTONIO, TX 78218",
+    "city": "SAN ANTONIO",
+    "zip": "78218",
+    "date_filed": "11/2026",
+    "month": "11",
+    "year": "2026",
+    "sale_date": "",
+    "is_new": false,
+    "run_ts": "2026-11-20T19:53:57Z",
+    "score": 10,
+    "flags": [],
+    "absentee": false,
+    "duplicate": false,
+    "days_until_sale": null,
+    "loan_amount": "",
+    "loan_date": "",
+    "lender": "",
+    "trustee": "",
+    "appraised_value": "370000",
+    "annual_taxes": "",
+    "mail_addr": "20 CAMPDEN CIR SAN ANTONIO, TX 78218",
+    "prop_id": "644009.0",
+    "land_value": "",
+    "improvement_value": "",
+    "stacked": false,
+    "ce_violations": false,
+    "deed_date": "7/2/2021",
+    "last_sale_amt": "",
+    "tenure_years": 5,
+    "tenure_score_bonus": 5,
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 370000
+      },
+      {
+        "year": "2025",
+        "appraised": 375000
+      }
+    ],
+    "appr_trend": "flat",
+    "on_market_checked_at": "2026-11-20T21:43:00Z",
+    "appt_converted": false,
+    "appt_stale": false
+  },
+  {
+    "doc_number": "20260220545",
+    "ps_doc_id": "",
+    "type": "APPT",
+    "source": "publicsearch",
+    "county": "bexar",
+    "owner": "Frost William",
+    "address": "1643 W WOODLAWN AVE \r\nSAN ANTONIO, TX 78201",
+    "city": "SAN ANTONIO",
+    "zip": "78201",
+    "date_filed": "11/2026",
+    "month": "11",
+    "year": "2026",
+    "sale_date": "",
+    "is_new": false,
+    "run_ts": "2026-11-14T17:52:18Z",
+    "score": 10,
+    "flags": [
+      "LONG HELD"
+    ],
+    "absentee": false,
+    "duplicate": false,
+    "days_until_sale": null,
+    "loan_amount": "",
+    "loan_date": "",
+    "lender": "",
+    "trustee": "",
+    "appraised_value": "191930",
+    "annual_taxes": "",
+    "mail_addr": "1643 W WOODLAWN AVE SAN ANTONIO, TX 78201-5465",
+    "prop_id": "123348.0",
+    "land_value": "",
+    "improvement_value": "",
+    "stacked": false,
+    "ce_violations": false,
+    "deed_date": "5/12/2015",
+    "last_sale_amt": "",
+    "tenure_years": 11,
+    "tenure_score_bonus": 15,
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 191930
+      },
+      {
+        "year": "2025",
+        "appraised": 222070
+      }
+    ],
+    "appr_trend": "down",
+    "on_market_checked_at": "2026-11-14T19:54:06Z",
+    "appt_converted": false,
+    "appt_stale": false
+  },
+  {
+    "doc_number": "20260217910",
+    "ps_doc_id": "",
+    "type": "APPT",
+    "source": "publicsearch",
+    "county": "bexar",
+    "owner": "Morris Philip Jr",
+    "address": "15255 BENT MOSS ST",
+    "city": "SAN ANTONIO",
+    "zip": "78232",
+    "date_filed": "11/2026",
+    "month": "11",
+    "year": "2026",
+    "sale_date": "",
+    "is_new": false,
+    "run_ts": "2026-11-11T14:22:47Z",
+    "score": 10,
+    "flags": [
+      "LONG HELD"
+    ],
+    "absentee": false,
+    "duplicate": false,
+    "days_until_sale": null,
+    "loan_amount": "",
+    "loan_date": "",
+    "lender": "",
+    "trustee": "",
+    "appraised_value": "326280",
+    "annual_taxes": "",
+    "mail_addr": "15255 BENT MOSS ST SAN ANTONIO, TX 78232-4247",
+    "prop_id": "624703.0",
+    "land_value": "",
+    "improvement_value": "",
+    "stacked": false,
+    "ce_violations": false,
+    "deed_date": "7/30/2007",
+    "last_sale_amt": "",
+    "tenure_years": 19,
+    "tenure_score_bonus": 25,
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 326280
+      },
+      {
+        "year": "2025",
+        "appraised": 326280
+      }
+    ],
+    "appr_trend": "flat",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-11-11T15:39:14Z",
+    "arv_estimate": 322420,
+    "arv_status": "SOLD",
+    "arv_sqft": 1698,
+    "arv_fetched_at": "2026-11-11T15:39:14Z",
+    "appt_converted": false,
+    "appt_stale": false,
+    "ghl_pushed": true,
+    "ghl_pushed_at": "2026-10-25T15:46:25.276Z",
+    "ghl_id": "UMrgZb5hRjeGSrNP2GCp"
+  },
+  {
     "type": "NOF",
     "address": "22707 SAVANNAH HTS",
     "owner": "CASTRO FELIPE R & RUIZ GEMMA",
@@ -39478,7 +39695,7 @@
     "ghl_id": "xsQCbGbcFYfO8dnFNH87",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-14T20:00:40Z",
+    "on_market_checked_at": "2026-12-07T19:11:23Z",
     "arv_estimate": 110500,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 744,
@@ -39538,7 +39755,7 @@
     "ce_case_id": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-14T20:00:41Z",
+    "on_market_checked_at": "2026-12-07T19:11:25Z",
     "arv_estimate": 237000,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 2376,
@@ -39602,7 +39819,7 @@
     "ce_case_id": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-09-14T20:00:43Z",
+    "on_market_checked_at": "2026-12-07T19:11:26Z",
     "arv_estimate": 212934,
     "arv_status": "SOLD",
     "arv_sqft": 1760,
@@ -39657,7 +39874,7 @@
     "ghl_id": "eCqA7qYsq5omgvnTaHFy",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-14T20:00:45Z",
+    "on_market_checked_at": "2026-12-07T19:11:28Z",
     "arv_estimate": 68000,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 946,
@@ -39713,7 +39930,7 @@
     "land_value": "44310.0",
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-09-14T23:13:55Z",
+    "on_market_checked_at": "2026-12-07T19:11:29Z",
     "arv_estimate": 69100,
     "arv_status": "FOR_SALE",
     "arv_sqft": 888,
@@ -39771,7 +39988,7 @@
     "ghl_id": "HRJoSuUG8UbJSzscWbV6",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-14T23:13:56Z",
+    "on_market_checked_at": "2026-12-07T19:11:31Z",
     "arv_estimate": 129186,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 735,
@@ -39828,7 +40045,7 @@
     "ce_case_id": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-14T23:13:58Z",
+    "on_market_checked_at": "2026-12-07T19:11:32Z",
     "arv_estimate": 291221,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 3697,
@@ -39884,7 +40101,7 @@
     "ce_case_id": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-09-14T23:14:00Z",
+    "on_market_checked_at": "2026-12-07T19:11:34Z",
     "arv_estimate": 129349,
     "arv_status": "SOLD",
     "arv_sqft": 936,
@@ -39939,7 +40156,7 @@
     "land_value": "66060.0",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-09-14T23:14:01Z",
+    "on_market_checked_at": "2026-12-07T19:11:35Z",
     "arv_estimate": 214000,
     "arv_status": "SOLD",
     "arv_sqft": 1729,
@@ -40076,7 +40293,7 @@
     "ce_case_id": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-14T23:14:12Z",
+    "on_market_checked_at": "2026-12-07T19:11:37Z",
     "arv_estimate": 157300,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1025,
@@ -40131,7 +40348,7 @@
     "land_value": "77980.0",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-09-14T23:14:14Z",
+    "on_market_checked_at": "2026-12-07T19:11:39Z",
     "arv_estimate": 170000,
     "arv_status": "SOLD",
     "arv_sqft": 1208,
@@ -40193,7 +40410,7 @@
     "ghl_id": "ZSfvOGy6JQ3V5U7AUm5e",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-14T23:14:15Z",
+    "on_market_checked_at": "2026-12-07T19:11:40Z",
     "arv_estimate": 176000,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1300,
@@ -40246,7 +40463,7 @@
     "land_value": "29230.0",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-09-14T23:14:17Z",
+    "on_market_checked_at": "2026-12-07T19:11:42Z",
     "arv_estimate": 137512,
     "arv_status": "SOLD",
     "arv_sqft": 1122,
@@ -40298,7 +40515,7 @@
     "land_value": "71060.0",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-09-15T15:45:02Z",
+    "on_market_checked_at": "2026-12-07T19:11:43Z",
     "arv_estimate": 200100,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1298,
@@ -40353,7 +40570,7 @@
     "ghl_id": "sa0LgbJZ3ErKL42853gI",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-09-15T15:45:05Z",
+    "on_market_checked_at": "2026-12-07T19:11:45Z",
     "arv_estimate": 370400,
     "arv_status": "SOLD",
     "arv_sqft": 1648,
@@ -53035,6 +53252,60 @@
     "arv_fetched_at": "2026-08-30T22:38:29Z"
   },
   {
+    "doc_number": "20260232869",
+    "ps_doc_id": "",
+    "type": "APPT",
+    "source": "publicsearch",
+    "county": "bexar",
+    "owner": "Overgard Andy",
+    "address": "3231 MORNING CREEK",
+    "city": "SAN ANTONIO",
+    "zip": "78009",
+    "date_filed": "12/2026",
+    "month": "12",
+    "year": "2026",
+    "sale_date": "",
+    "is_new": false,
+    "run_ts": "2026-12-07T15:18:33Z",
+    "score": 8,
+    "flags": [
+      "ABSENTEE"
+    ],
+    "absentee": true,
+    "duplicate": false,
+    "days_until_sale": null,
+    "loan_amount": "",
+    "loan_date": "",
+    "lender": "",
+    "trustee": "",
+    "appraised_value": "303000",
+    "annual_taxes": "",
+    "mail_addr": "214 CR 4770 CASTROVILLE, TX 78009",
+    "prop_id": "677973.0",
+    "land_value": "",
+    "improvement_value": "",
+    "stacked": false,
+    "ce_violations": false,
+    "deed_date": "",
+    "last_sale_amt": "",
+    "tenure_years": null,
+    "tenure_score_bonus": 0,
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 303000
+      },
+      {
+        "year": "2025",
+        "appraised": 310000
+      }
+    ],
+    "appr_trend": "down",
+    "on_market_checked_at": "2026-12-07T19:11:16Z",
+    "appt_converted": false,
+    "appt_stale": false
+  },
+  {
     "doc_number": "CE-2D22A74100",
     "type": "CE",
     "source": "code_enforcement",
@@ -53051,7 +53322,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53078,7 +53348,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "453223",
@@ -53109,7 +53379,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53136,7 +53405,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "423384",
@@ -53163,7 +53432,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53190,7 +53458,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "370889",
@@ -53215,7 +53483,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53242,7 +53509,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "468058",
@@ -53268,7 +53535,6 @@
     "flags": [
       "CODE ENFORCE",
       "DUPLICATE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53294,7 +53560,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "621639",
@@ -53325,7 +53591,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53351,7 +53616,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "369993",
@@ -53382,7 +53647,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53409,7 +53673,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "465255",
@@ -53434,7 +53698,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53463,7 +53726,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "412542",
@@ -53494,7 +53757,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53520,7 +53782,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "392625",
@@ -53545,7 +53807,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53571,7 +53832,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "132968",
@@ -53597,7 +53858,6 @@
     "flags": [
       "CODE ENFORCE",
       "DUPLICATE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53623,7 +53883,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "374601",
@@ -53655,7 +53915,6 @@
     "flags": [
       "CODE ENFORCE",
       "DUPLICATE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53681,7 +53940,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "153345",
@@ -53706,7 +53965,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53732,7 +53990,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "442347",
@@ -53757,7 +54015,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53782,7 +54039,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "402753",
@@ -53813,7 +54070,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53838,12 +54094,19 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "518240",
     "stacked": false,
-    "days_until_sale": null
+    "days_until_sale": null,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-07T19:11:18Z",
+    "arv_estimate": 211000,
+    "arv_status": "SOLD",
+    "arv_sqft": 1832,
+    "arv_fetched_at": "2026-12-07T19:11:18Z"
   },
   {
     "doc_number": "CE-0353D6F1EC",
@@ -53862,7 +54125,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53888,12 +54150,19 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "414715",
     "stacked": false,
-    "days_until_sale": null
+    "days_until_sale": null,
+    "on_market": false,
+    "on_market_status": "OFF_MARKET",
+    "on_market_checked_at": "2026-12-07T19:11:20Z",
+    "arv_estimate": 247900,
+    "arv_status": "OFF_MARKET",
+    "arv_sqft": 1620,
+    "arv_fetched_at": "2026-12-07T19:11:20Z"
   },
   {
     "doc_number": "CE-AF49D287FD",
@@ -53912,7 +54181,6 @@
     "duplicate": false,
     "flags": [
       "CODE ENFORCE",
-      "NEW",
       "OPEN VIOLATION"
     ],
     "score": 8,
@@ -53938,12 +54206,15 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "is_new": true,
+    "is_new": false,
     "run_ts": "2026-12-07T14:47:25Z",
     "land_value": "",
     "prop_id": "609233",
     "stacked": false,
-    "days_until_sale": null
+    "days_until_sale": null,
+    "on_market": false,
+    "on_market_status": "FOR_RENT",
+    "on_market_checked_at": "2026-12-07T19:11:22Z"
   },
   {
     "doc_number": "CE-A037843F54",
@@ -62708,69 +62979,6 @@
     "appt_stale": false
   },
   {
-    "doc_number": "20260226195",
-    "ps_doc_id": "",
-    "type": "APPT",
-    "source": "publicsearch",
-    "county": "bexar",
-    "owner": "Us Bank National Association",
-    "address": "5105 CRESTWOOD HILL DR",
-    "city": "SAN ANTONIO",
-    "zip": "78244",
-    "date_filed": "11/2026",
-    "month": "11",
-    "year": "2026",
-    "sale_date": "",
-    "is_new": false,
-    "run_ts": "2026-11-24T22:14:28Z",
-    "score": 6,
-    "flags": [
-      "DUPLICATE"
-    ],
-    "absentee": false,
-    "duplicate": true,
-    "days_until_sale": null,
-    "loan_amount": "",
-    "loan_date": "",
-    "lender": "",
-    "trustee": "",
-    "appraised_value": "220040",
-    "annual_taxes": "",
-    "mail_addr": "5105 CRESTWOOD HILL DRIVE SAN ANTONIO, TX 78244",
-    "prop_id": "319771.0",
-    "land_value": "",
-    "improvement_value": "",
-    "stacked": false,
-    "ce_violations": false,
-    "deed_date": "",
-    "last_sale_amt": "",
-    "tenure_years": null,
-    "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 220040
-      },
-      {
-        "year": "2025",
-        "appraised": 231200
-      }
-    ],
-    "appr_trend": "down",
-    "on_market": false,
-    "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-11-25T00:03:20Z",
-    "arv_estimate": 227200,
-    "arv_status": "OFF_MARKET",
-    "arv_sqft": 1877,
-    "arv_fetched_at": "2026-11-25T00:03:20Z",
-    "appt_converted": false,
-    "appt_stale": false,
-    "ghl_pushed": true,
-    "ghl_pushed_at": "2026-06-16T23:02:07.689Z",
-    "ghl_id": "DrF8ScOMzOiooJ9kPPg6"
-  },
-  {
     "doc_number": "20260226058",
     "ps_doc_id": "",
     "type": "APPT",
@@ -62824,110 +63032,6 @@
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-08-10T16:20:17.788Z",
     "ghl_id": "A3kMKFLjbDaW23Ul7Hoy"
-  },
-  {
-    "doc_number": "20260224864",
-    "ps_doc_id": "",
-    "type": "APPT",
-    "source": "publicsearch",
-    "county": "bexar",
-    "owner": "Lopez Markus",
-    "address": "20 CAMPDEN CIR \r\nSAN ANTONIO, TX 78218",
-    "city": "SAN ANTONIO",
-    "zip": "78218",
-    "date_filed": "11/2026",
-    "month": "11",
-    "year": "2026",
-    "sale_date": "",
-    "is_new": false,
-    "run_ts": "2026-11-20T19:53:57Z",
-    "score": 6,
-    "flags": [],
-    "absentee": false,
-    "duplicate": false,
-    "days_until_sale": null,
-    "loan_amount": "",
-    "loan_date": "",
-    "lender": "",
-    "trustee": "",
-    "appraised_value": "370000",
-    "annual_taxes": "",
-    "mail_addr": "20 CAMPDEN CIR SAN ANTONIO, TX 78218",
-    "prop_id": "644009.0",
-    "land_value": "",
-    "improvement_value": "",
-    "stacked": false,
-    "ce_violations": false,
-    "deed_date": "",
-    "last_sale_amt": "",
-    "tenure_years": null,
-    "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 370000
-      },
-      {
-        "year": "2025",
-        "appraised": 375000
-      }
-    ],
-    "appr_trend": "flat",
-    "on_market_checked_at": "2026-11-20T21:43:00Z",
-    "appt_converted": false,
-    "appt_stale": false
-  },
-  {
-    "doc_number": "20260220545",
-    "ps_doc_id": "",
-    "type": "APPT",
-    "source": "publicsearch",
-    "county": "bexar",
-    "owner": "Frost William",
-    "address": "1643 W WOODLAWN AVE \r\nSAN ANTONIO, TX 78201",
-    "city": "SAN ANTONIO",
-    "zip": "78201",
-    "date_filed": "11/2026",
-    "month": "11",
-    "year": "2026",
-    "sale_date": "",
-    "is_new": false,
-    "run_ts": "2026-11-14T17:52:18Z",
-    "score": 6,
-    "flags": [],
-    "absentee": false,
-    "duplicate": false,
-    "days_until_sale": null,
-    "loan_amount": "",
-    "loan_date": "",
-    "lender": "",
-    "trustee": "",
-    "appraised_value": "191930",
-    "annual_taxes": "",
-    "mail_addr": "1643 W WOODLAWN AVE SAN ANTONIO, TX 78201-5465",
-    "prop_id": "123348.0",
-    "land_value": "",
-    "improvement_value": "",
-    "stacked": false,
-    "ce_violations": false,
-    "deed_date": "",
-    "last_sale_amt": "",
-    "tenure_years": null,
-    "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 191930
-      },
-      {
-        "year": "2025",
-        "appraised": 222070
-      }
-    ],
-    "appr_trend": "down",
-    "on_market_checked_at": "2026-11-14T19:54:06Z",
-    "appt_converted": false,
-    "appt_stale": false
   },
   {
     "doc_number": "20260219905",
@@ -62987,67 +63091,6 @@
     "ghl_id": "QFkHuzoEIWniqjpceKAp"
   },
   {
-    "doc_number": "20260217910",
-    "ps_doc_id": "",
-    "type": "APPT",
-    "source": "publicsearch",
-    "county": "bexar",
-    "owner": "Morris Philip Jr",
-    "address": "15255 BENT MOSS ST",
-    "city": "SAN ANTONIO",
-    "zip": "78232",
-    "date_filed": "11/2026",
-    "month": "11",
-    "year": "2026",
-    "sale_date": "",
-    "is_new": false,
-    "run_ts": "2026-11-11T14:22:47Z",
-    "score": 6,
-    "flags": [],
-    "absentee": false,
-    "duplicate": false,
-    "days_until_sale": null,
-    "loan_amount": "",
-    "loan_date": "",
-    "lender": "",
-    "trustee": "",
-    "appraised_value": "326280",
-    "annual_taxes": "",
-    "mail_addr": "15255 BENT MOSS ST SAN ANTONIO, TX 78232-4247",
-    "prop_id": "624703.0",
-    "land_value": "",
-    "improvement_value": "",
-    "stacked": false,
-    "ce_violations": false,
-    "deed_date": "",
-    "last_sale_amt": "",
-    "tenure_years": null,
-    "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 326280
-      },
-      {
-        "year": "2025",
-        "appraised": 326280
-      }
-    ],
-    "appr_trend": "flat",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-11-11T15:39:14Z",
-    "arv_estimate": 322420,
-    "arv_status": "SOLD",
-    "arv_sqft": 1698,
-    "arv_fetched_at": "2026-11-11T15:39:14Z",
-    "appt_converted": false,
-    "appt_stale": false,
-    "ghl_pushed": true,
-    "ghl_pushed_at": "2026-10-25T15:46:25.276Z",
-    "ghl_id": "UMrgZb5hRjeGSrNP2GCp"
-  },
-  {
     "doc_number": "20260217405",
     "ps_doc_id": "",
     "type": "APPT",
@@ -63072,9 +63115,9 @@
     "loan_date": "",
     "lender": "",
     "trustee": "",
-    "appraised_value": "144760.0",
+    "appraised_value": "144760",
     "annual_taxes": "",
-    "mail_addr": "",
+    "mail_addr": "306 SAINT LOUIS AVE SAN ANTONIO, TX 78237",
     "prop_id": "409730.0",
     "land_value": "",
     "improvement_value": "",
@@ -63091,7 +63134,22 @@
     "appt_stale": false,
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-11-10T15:51:40.464Z",
-    "ghl_id": "y1ZC0X6Xa6Hm1ZzvDAhU"
+    "ghl_id": "y1ZC0X6Xa6Hm1ZzvDAhU",
+    "deed_date": "5/23/2022",
+    "last_sale_amt": "",
+    "tenure_years": 4,
+    "tenure_score_bonus": 0,
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 144760
+      },
+      {
+        "year": "2025",
+        "appraised": 158580
+      }
+    ],
+    "appr_trend": "down"
   },
   {
     "doc_number": "20260216408",
@@ -63231,9 +63289,9 @@
     "loan_date": "",
     "lender": "",
     "trustee": "",
-    "appraised_value": "231310.0",
+    "appraised_value": "231310",
     "annual_taxes": "",
-    "mail_addr": "",
+    "mail_addr": "8147 BABE RUTH ST SAN ANTONIO, TX 78240-2902",
     "prop_id": "684612.0",
     "land_value": "",
     "improvement_value": "",
@@ -63244,7 +63302,22 @@
     "appt_stale": false,
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-09-13T18:40:18.858Z",
-    "ghl_id": "hKryaWyJjVH40PEVtZr5"
+    "ghl_id": "hKryaWyJjVH40PEVtZr5",
+    "deed_date": "11/12/2026",
+    "last_sale_amt": "",
+    "tenure_years": 0,
+    "tenure_score_bonus": 0,
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 231310
+      },
+      {
+        "year": "2025",
+        "appraised": 231310
+      }
+    ],
+    "appr_trend": "flat"
   },
   {
     "type": "NOF",
