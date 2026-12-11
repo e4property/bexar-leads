@@ -1,359 +1,5 @@
 [
   {
-    "type": "NOF",
-    "address": "2362 W GRAMERCY PL",
-    "owner": "GONZALEZ MARTHA S & LOUIS A JR",
-    "mail_addr": "2362 W GRAMERCY PL SAN ANTONIO, TX 78201-4826",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "20270100185",
-    "ps_doc_id": "",
-    "year": "2026",
-    "month": "12",
-    "city": "ADKINS",
-    "zip": "78101",
-    "school_dist": "",
-    "date_filed": "12/2026",
-    "date_recorded": "12/10/2026",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T23:14:42Z",
-    "flags": [
-      "HAS SALE DATE",
-      "AUCTION SOON",
-      "LONG HELD"
-    ],
-    "source": "publicsearch",
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "sale_date_arcgis": "",
-    "tenure_years": 14,
-    "tenure_score_bonus": 15,
-    "prop_id": "432431",
-    "deed_date": "11/30/2012",
-    "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 538570
-      },
-      {
-        "year": "2025",
-        "appraised": 544740
-      }
-    ],
-    "appr_trend": "flat",
-    "appraised_value": "538570",
-    "annual_taxes": "",
-    "land_value": "",
-    "on_market_checked_at": "2026-12-10T23:39:16Z",
-    "stacked": false,
-    "score": 10,
-    "days_until_sale": 24
-  },
-  {
-    "type": "NOF",
-    "address": "6519 WIND CYN",
-    "owner": "TYSON BRADLEY T",
-    "mail_addr": "6519 WIND CYN SAN ANTONIO, TX 78239-4401",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "20270100186",
-    "ps_doc_id": "",
-    "year": "2026",
-    "month": "12",
-    "city": "SAN ANTONIO",
-    "zip": "78239",
-    "school_dist": "",
-    "date_filed": "12/2026",
-    "date_recorded": "12/10/2026",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T23:14:42Z",
-    "flags": [
-      "HAS SALE DATE",
-      "AUCTION SOON",
-      "LONG HELD"
-    ],
-    "source": "publicsearch",
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "sale_date_arcgis": "",
-    "tenure_years": 10,
-    "tenure_score_bonus": 15,
-    "prop_id": "1215918",
-    "deed_date": "9/19/2016",
-    "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 260040
-      },
-      {
-        "year": "2025",
-        "appraised": 256690
-      }
-    ],
-    "appr_trend": "flat",
-    "appraised_value": "260040",
-    "annual_taxes": "",
-    "land_value": "",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-10T23:39:18Z",
-    "arv_estimate": 258523,
-    "arv_status": "SOLD",
-    "arv_sqft": 1906,
-    "arv_fetched_at": "2026-12-10T23:39:18Z",
-    "stacked": false,
-    "score": 10,
-    "days_until_sale": 24
-  },
-  {
-    "type": "NOF",
-    "address": "6714 HARBOR FLDS",
-    "owner": "BRYANT LINDA C",
-    "mail_addr": "6714 HARBOR FLDS CONVERSE, TX 78109-3550",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "20270100184",
-    "ps_doc_id": "",
-    "year": "2026",
-    "month": "12",
-    "city": "CONVERSE",
-    "zip": "78109",
-    "school_dist": "",
-    "date_filed": "12/2026",
-    "date_recorded": "12/10/2026",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T23:14:42Z",
-    "flags": [
-      "HAS SALE DATE",
-      "AUCTION SOON",
-      "LONG HELD"
-    ],
-    "source": "publicsearch",
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "sale_date_arcgis": "",
-    "tenure_years": 19,
-    "tenure_score_bonus": 25,
-    "prop_id": "1071993",
-    "deed_date": "5/1/2007",
-    "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 330430
-      },
-      {
-        "year": "2025",
-        "appraised": 333740
-      }
-    ],
-    "appr_trend": "flat",
-    "appraised_value": "330430",
-    "annual_taxes": "",
-    "land_value": "",
-    "on_market": false,
-    "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-10T23:39:23Z",
-    "arv_estimate": 309693,
-    "arv_status": "OFF_MARKET",
-    "arv_sqft": 3623,
-    "arv_fetched_at": "2026-12-10T23:39:23Z",
-    "stacked": false,
-    "score": 10,
-    "days_until_sale": 24
-  },
-  {
-    "type": "NOF",
-    "address": "4311 LAKEWAY DR",
-    "owner": "MARTINEZ LISA MARIE",
-    "mail_addr": "4311 LAKEWAY DR SAN ANTONIO, TX 78244",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "20270100173",
-    "ps_doc_id": "",
-    "year": "2026",
-    "month": "12",
-    "city": "SAN ANTONIO",
-    "zip": "78244",
-    "school_dist": "",
-    "date_filed": "12/2026",
-    "date_recorded": "12/10/2026",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T23:14:42Z",
-    "flags": [
-      "HAS SALE DATE",
-      "AUCTION SOON"
-    ],
-    "source": "publicsearch",
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "sale_date_arcgis": "",
-    "tenure_years": 5,
-    "tenure_score_bonus": 5,
-    "prop_id": "323924",
-    "deed_date": "5/19/2021",
-    "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 267620
-      },
-      {
-        "year": "2025",
-        "appraised": 327880
-      }
-    ],
-    "appr_trend": "down",
-    "appraised_value": "267620",
-    "annual_taxes": "",
-    "land_value": "",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-10T23:39:38Z",
-    "arv_estimate": 263000,
-    "arv_status": "SOLD",
-    "arv_sqft": 2675,
-    "arv_fetched_at": "2026-12-10T23:39:38Z",
-    "stacked": false,
-    "score": 10,
-    "days_until_sale": 24
-  },
-  {
-    "type": "NOF",
-    "address": "5602 OCEAN SIDE ST",
-    "owner": "C-BASS 2007-SP1 TRUST",
-    "mail_addr": "1661 WORTHINGTON RD STE 100 WEST PALM BEACH, FL 33409-6493",
-    "absentee": true,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "20270100169",
-    "ps_doc_id": "",
-    "year": "2026",
-    "month": "12",
-    "city": "SAN ANTONIO",
-    "zip": "78242",
-    "school_dist": "",
-    "date_filed": "12/2026",
-    "date_recorded": "12/10/2026",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T23:14:42Z",
-    "flags": [
-      "ABSENTEE",
-      "HAS SALE DATE",
-      "AUCTION SOON",
-      "LONG HELD"
-    ],
-    "source": "publicsearch",
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "sale_date_arcgis": "",
-    "tenure_years": 10,
-    "tenure_score_bonus": 15,
-    "prop_id": "658662",
-    "deed_date": "10/4/2016",
-    "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 208440
-      },
-      {
-        "year": "2025",
-        "appraised": 223450
-      }
-    ],
-    "appr_trend": "down",
-    "appraised_value": "208440",
-    "annual_taxes": "",
-    "land_value": "",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-10T23:39:49Z",
-    "arv_estimate": 203600,
-    "arv_status": "SOLD",
-    "arv_sqft": 1779,
-    "arv_fetched_at": "2026-12-10T23:39:49Z",
-    "stacked": false,
-    "score": 10,
-    "days_until_sale": 24
-  },
-  {
-    "type": "NOF",
-    "address": "4014 SKYLARK AVE",
-    "owner": "STOLOWSKI TIMOTHY G &  MARTHA A",
-    "mail_addr": "4014 SKYLARK AVE SAN ANTONIO, TX 78210-5747",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "20270100170",
-    "ps_doc_id": "",
-    "year": "2026",
-    "month": "12",
-    "city": "SAN ANTONIO",
-    "zip": "78210",
-    "school_dist": "",
-    "date_filed": "12/2026",
-    "date_recorded": "12/10/2026",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T23:14:42Z",
-    "flags": [
-      "HAS SALE DATE",
-      "AUCTION SOON",
-      "LONG HELD"
-    ],
-    "source": "publicsearch",
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "sale_date_arcgis": "",
-    "tenure_years": 16,
-    "tenure_score_bonus": 25,
-    "prop_id": "395526",
-    "deed_date": "9/18/2010",
-    "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 249560
-      },
-      {
-        "year": "2025",
-        "appraised": 258240
-      }
-    ],
-    "appr_trend": "down",
-    "appraised_value": "249560",
-    "annual_taxes": "",
-    "land_value": "",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-10T23:39:51Z",
-    "arv_estimate": 255853,
-    "arv_status": "SOLD",
-    "arv_sqft": 1903,
-    "arv_fetched_at": "2026-12-10T23:39:51Z",
-    "stacked": false,
-    "score": 10,
-    "days_until_sale": 24
-  },
-  {
     "type": "TAX",
     "address": "427 WESTFALL AVE",
     "owner": "F&DM HOLDINGS LLC",
@@ -493,17 +139,8 @@
     "appraised_value": "37910",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 37910
-      },
-      {
-        "year": "2025",
-        "appraised": 42180
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-12-10T14:40:08Z",
@@ -872,17 +509,8 @@
     "appraised_value": "62050",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 62050
-      },
-      {
-        "year": "2025",
-        "appraised": 62050
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market_checked_at": "2026-12-10T14:40:20Z",
     "stacked": false,
     "score": 10,
@@ -922,17 +550,8 @@
     "appraised_value": "167520",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 167520
-      },
-      {
-        "year": "2025",
-        "appraised": 170730
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-12-10T14:40:21Z",
@@ -1209,6 +828,360 @@
     ],
     "appr_trend": "flat",
     "on_market_checked_at": "2026-12-10T14:40:30Z",
+    "stacked": false,
+    "score": 10,
+    "days_until_sale": 24
+  },
+  {
+    "type": "NOF",
+    "address": "2362 W GRAMERCY PL",
+    "owner": "GONZALEZ MARTHA S & LOUIS A JR",
+    "mail_addr": "2362 W GRAMERCY PL SAN ANTONIO, TX 78201-4826",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "20270100185",
+    "ps_doc_id": "",
+    "year": "2026",
+    "month": "12",
+    "city": "ADKINS",
+    "zip": "78101",
+    "school_dist": "",
+    "date_filed": "12/2026",
+    "date_recorded": "12/10/2026",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T23:14:42Z",
+    "flags": [
+      "HAS SALE DATE",
+      "AUCTION SOON",
+      "LONG HELD"
+    ],
+    "source": "publicsearch",
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "sale_date_arcgis": "",
+    "tenure_years": 14,
+    "tenure_score_bonus": 15,
+    "prop_id": "432431",
+    "deed_date": "11/30/2012",
+    "last_sale_amt": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 538570
+      },
+      {
+        "year": "2025",
+        "appraised": 544740
+      }
+    ],
+    "appr_trend": "flat",
+    "appraised_value": "538570",
+    "annual_taxes": "",
+    "land_value": "",
+    "on_market_checked_at": "2026-12-10T23:39:16Z",
+    "stacked": false,
+    "score": 10,
+    "days_until_sale": 24
+  },
+  {
+    "type": "NOF",
+    "address": "6519 WIND CYN",
+    "owner": "TYSON BRADLEY T",
+    "mail_addr": "6519 WIND CYN SAN ANTONIO, TX 78239-4401",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "20270100186",
+    "ps_doc_id": "",
+    "year": "2026",
+    "month": "12",
+    "city": "SAN ANTONIO",
+    "zip": "78239",
+    "school_dist": "",
+    "date_filed": "12/2026",
+    "date_recorded": "12/10/2026",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T23:14:42Z",
+    "flags": [
+      "HAS SALE DATE",
+      "AUCTION SOON",
+      "LONG HELD"
+    ],
+    "source": "publicsearch",
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "sale_date_arcgis": "",
+    "tenure_years": 10,
+    "tenure_score_bonus": 15,
+    "prop_id": "1215918",
+    "deed_date": "9/19/2016",
+    "last_sale_amt": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 260040
+      },
+      {
+        "year": "2025",
+        "appraised": 256690
+      }
+    ],
+    "appr_trend": "flat",
+    "appraised_value": "260040",
+    "annual_taxes": "",
+    "land_value": "",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-10T23:39:18Z",
+    "arv_estimate": 258523,
+    "arv_status": "SOLD",
+    "arv_sqft": 1906,
+    "arv_fetched_at": "2026-12-10T23:39:18Z",
+    "stacked": false,
+    "score": 10,
+    "days_until_sale": 24
+  },
+  {
+    "type": "NOF",
+    "address": "6714 HARBOR FLDS",
+    "owner": "BRYANT LINDA C",
+    "mail_addr": "6714 HARBOR FLDS CONVERSE, TX 78109-3550",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "20270100184",
+    "ps_doc_id": "",
+    "year": "2026",
+    "month": "12",
+    "city": "CONVERSE",
+    "zip": "78109",
+    "school_dist": "",
+    "date_filed": "12/2026",
+    "date_recorded": "12/10/2026",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T23:14:42Z",
+    "flags": [
+      "HAS SALE DATE",
+      "AUCTION SOON",
+      "LONG HELD"
+    ],
+    "source": "publicsearch",
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "sale_date_arcgis": "",
+    "tenure_years": 19,
+    "tenure_score_bonus": 25,
+    "prop_id": "1071993",
+    "deed_date": "5/1/2007",
+    "last_sale_amt": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 330430
+      },
+      {
+        "year": "2025",
+        "appraised": 333740
+      }
+    ],
+    "appr_trend": "flat",
+    "appraised_value": "330430",
+    "annual_taxes": "",
+    "land_value": "",
+    "on_market": false,
+    "on_market_status": "OFF_MARKET",
+    "on_market_checked_at": "2026-12-10T23:39:23Z",
+    "arv_estimate": 309693,
+    "arv_status": "OFF_MARKET",
+    "arv_sqft": 3623,
+    "arv_fetched_at": "2026-12-10T23:39:23Z",
+    "stacked": false,
+    "score": 10,
+    "days_until_sale": 24
+  },
+  {
+    "type": "NOF",
+    "address": "4311 LAKEWAY DR",
+    "owner": "MARTINEZ LISA MARIE",
+    "mail_addr": "4311 LAKEWAY DR SAN ANTONIO, TX 78244",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "20270100173",
+    "ps_doc_id": "",
+    "year": "2026",
+    "month": "12",
+    "city": "SAN ANTONIO",
+    "zip": "78244",
+    "school_dist": "",
+    "date_filed": "12/2026",
+    "date_recorded": "12/10/2026",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T23:14:42Z",
+    "flags": [
+      "HAS SALE DATE",
+      "AUCTION SOON"
+    ],
+    "source": "publicsearch",
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "sale_date_arcgis": "",
+    "tenure_years": 5,
+    "tenure_score_bonus": 5,
+    "prop_id": "323924",
+    "deed_date": "5/19/2021",
+    "last_sale_amt": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 267620
+      },
+      {
+        "year": "2025",
+        "appraised": 327880
+      }
+    ],
+    "appr_trend": "down",
+    "appraised_value": "267620",
+    "annual_taxes": "",
+    "land_value": "",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-10T23:39:38Z",
+    "arv_estimate": 263000,
+    "arv_status": "SOLD",
+    "arv_sqft": 2675,
+    "arv_fetched_at": "2026-12-10T23:39:38Z",
+    "stacked": false,
+    "score": 10,
+    "days_until_sale": 24
+  },
+  {
+    "type": "NOF",
+    "address": "5602 OCEAN SIDE ST",
+    "owner": "C-BASS 2007-SP1 TRUST",
+    "mail_addr": "1661 WORTHINGTON RD STE 100 WEST PALM BEACH, FL 33409-6493",
+    "absentee": true,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "20270100169",
+    "ps_doc_id": "",
+    "year": "2026",
+    "month": "12",
+    "city": "SAN ANTONIO",
+    "zip": "78242",
+    "school_dist": "",
+    "date_filed": "12/2026",
+    "date_recorded": "12/10/2026",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T23:14:42Z",
+    "flags": [
+      "ABSENTEE",
+      "HAS SALE DATE",
+      "AUCTION SOON",
+      "LONG HELD"
+    ],
+    "source": "publicsearch",
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "sale_date_arcgis": "",
+    "tenure_years": 10,
+    "tenure_score_bonus": 15,
+    "prop_id": "658662",
+    "deed_date": "10/4/2016",
+    "last_sale_amt": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 208440
+      },
+      {
+        "year": "2025",
+        "appraised": 223450
+      }
+    ],
+    "appr_trend": "down",
+    "appraised_value": "208440",
+    "annual_taxes": "",
+    "land_value": "",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-10T23:39:49Z",
+    "arv_estimate": 203600,
+    "arv_status": "SOLD",
+    "arv_sqft": 1779,
+    "arv_fetched_at": "2026-12-10T23:39:49Z",
+    "stacked": false,
+    "score": 10,
+    "days_until_sale": 24
+  },
+  {
+    "type": "NOF",
+    "address": "4014 SKYLARK AVE",
+    "owner": "STOLOWSKI TIMOTHY G &  MARTHA A",
+    "mail_addr": "4014 SKYLARK AVE SAN ANTONIO, TX 78210-5747",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "20270100170",
+    "ps_doc_id": "",
+    "year": "2026",
+    "month": "12",
+    "city": "SAN ANTONIO",
+    "zip": "78210",
+    "school_dist": "",
+    "date_filed": "12/2026",
+    "date_recorded": "12/10/2026",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T23:14:42Z",
+    "flags": [
+      "HAS SALE DATE",
+      "AUCTION SOON",
+      "LONG HELD"
+    ],
+    "source": "publicsearch",
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "sale_date_arcgis": "",
+    "tenure_years": 16,
+    "tenure_score_bonus": 25,
+    "prop_id": "395526",
+    "deed_date": "9/18/2010",
+    "last_sale_amt": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 249560
+      },
+      {
+        "year": "2025",
+        "appraised": 258240
+      }
+    ],
+    "appr_trend": "down",
+    "appraised_value": "249560",
+    "annual_taxes": "",
+    "land_value": "",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-10T23:39:51Z",
+    "arv_estimate": 255853,
+    "arv_status": "SOLD",
+    "arv_sqft": 1903,
+    "arv_fetched_at": "2026-12-10T23:39:51Z",
     "stacked": false,
     "score": 10,
     "days_until_sale": 24
@@ -10865,6 +10838,117 @@
     "days_until_sale": 24
   },
   {
+    "type": "TAX",
+    "address": "118 PECHE ST",
+    "owner": "VELA ESMERALDA",
+    "mail_addr": "118 PECHE ST SAN ANTONIO, TX 78207-1711",
+    "absentee": false,
+    "duplicate": true,
+    "is_new": false,
+    "doc_number": "2022TA100662",
+    "tax_cause_no": "2022TA100662",
+    "year": "2027",
+    "month": "01",
+    "city": "SAN ANTONIO",
+    "zip": "78207",
+    "school_dist": "",
+    "date_filed": "01/2027",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T14:16:15Z",
+    "flags": [
+      "TAX FORE",
+      "DUPLICATE",
+      "HAS SALE DATE",
+      "AUCTION SOON"
+    ],
+    "source": "arcgis_tax",
+    "sale_date_arcgis": "",
+    "tenure_years": 0,
+    "tenure_score_bonus": 0,
+    "prop_id": "126821",
+    "deed_date": "9/7/2026",
+    "last_sale_amt": "",
+    "appraised_value": "81370",
+    "annual_taxes": "",
+    "land_value": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 81370
+      },
+      {
+        "year": "2025",
+        "appraised": 90680
+      }
+    ],
+    "appr_trend": "down",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-10T14:39:55Z",
+    "arv_estimate": 91200,
+    "arv_status": "SOLD",
+    "arv_sqft": 912,
+    "arv_fetched_at": "2026-12-10T14:39:55Z",
+    "stacked": false,
+    "score": 9,
+    "days_until_sale": 24
+  },
+  {
+    "type": "TAX",
+    "address": "4209 SILVER LAKE DR",
+    "owner": "JASSO RALPH & CHARLES ETTA",
+    "mail_addr": "4209 SILVER LAKE DR SAN ANTONIO, TX 78219-3922",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "2025TA101165",
+    "tax_cause_no": "2025TA101165",
+    "year": "2027",
+    "month": "01",
+    "city": "SAN ANTONIO",
+    "zip": "78219",
+    "school_dist": "",
+    "date_filed": "01/2027",
+    "sale_date": "01/05/2027",
+    "run_ts": "2026-12-10T14:16:15Z",
+    "flags": [
+      "TAX FORE",
+      "HAS SALE DATE",
+      "AUCTION SOON"
+    ],
+    "source": "arcgis_tax",
+    "sale_date_arcgis": "",
+    "tenure_years": 0,
+    "tenure_score_bonus": 0,
+    "prop_id": "503025",
+    "deed_date": "10/30/2026",
+    "last_sale_amt": "",
+    "appraised_value": "120010",
+    "annual_taxes": "",
+    "land_value": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 120010
+      },
+      {
+        "year": "2025",
+        "appraised": 126380
+      }
+    ],
+    "appr_trend": "down",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-10T14:39:58Z",
+    "arv_estimate": 128300,
+    "arv_status": "SOLD",
+    "arv_sqft": 897,
+    "arv_fetched_at": "2026-12-10T14:39:58Z",
+    "stacked": false,
+    "score": 9,
+    "days_until_sale": 24
+  },
+  {
     "type": "NOF",
     "address": "216 COOPER ST",
     "owner": "NORDQUIST MIRIAM CATHERINE",
@@ -10977,117 +11061,6 @@
     "arv_status": "SOLD",
     "arv_sqft": 1144,
     "arv_fetched_at": "2026-12-10T23:39:26Z",
-    "stacked": false,
-    "score": 9,
-    "days_until_sale": 24
-  },
-  {
-    "type": "TAX",
-    "address": "118 PECHE ST",
-    "owner": "VELA ESMERALDA",
-    "mail_addr": "118 PECHE ST SAN ANTONIO, TX 78207-1711",
-    "absentee": false,
-    "duplicate": true,
-    "is_new": false,
-    "doc_number": "2022TA100662",
-    "tax_cause_no": "2022TA100662",
-    "year": "2027",
-    "month": "01",
-    "city": "SAN ANTONIO",
-    "zip": "78207",
-    "school_dist": "",
-    "date_filed": "01/2027",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T14:16:15Z",
-    "flags": [
-      "TAX FORE",
-      "DUPLICATE",
-      "HAS SALE DATE",
-      "AUCTION SOON"
-    ],
-    "source": "arcgis_tax",
-    "sale_date_arcgis": "",
-    "tenure_years": 0,
-    "tenure_score_bonus": 0,
-    "prop_id": "126821",
-    "deed_date": "9/7/2026",
-    "last_sale_amt": "",
-    "appraised_value": "81370",
-    "annual_taxes": "",
-    "land_value": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 81370
-      },
-      {
-        "year": "2025",
-        "appraised": 90680
-      }
-    ],
-    "appr_trend": "down",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-10T14:39:55Z",
-    "arv_estimate": 91200,
-    "arv_status": "SOLD",
-    "arv_sqft": 912,
-    "arv_fetched_at": "2026-12-10T14:39:55Z",
-    "stacked": false,
-    "score": 9,
-    "days_until_sale": 24
-  },
-  {
-    "type": "TAX",
-    "address": "4209 SILVER LAKE DR",
-    "owner": "JASSO RALPH & CHARLES ETTA",
-    "mail_addr": "4209 SILVER LAKE DR SAN ANTONIO, TX 78219-3922",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "2025TA101165",
-    "tax_cause_no": "2025TA101165",
-    "year": "2027",
-    "month": "01",
-    "city": "SAN ANTONIO",
-    "zip": "78219",
-    "school_dist": "",
-    "date_filed": "01/2027",
-    "sale_date": "01/05/2027",
-    "run_ts": "2026-12-10T14:16:15Z",
-    "flags": [
-      "TAX FORE",
-      "HAS SALE DATE",
-      "AUCTION SOON"
-    ],
-    "source": "arcgis_tax",
-    "sale_date_arcgis": "",
-    "tenure_years": 0,
-    "tenure_score_bonus": 0,
-    "prop_id": "503025",
-    "deed_date": "10/30/2026",
-    "last_sale_amt": "",
-    "appraised_value": "120010",
-    "annual_taxes": "",
-    "land_value": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 120010
-      },
-      {
-        "year": "2025",
-        "appraised": 126380
-      }
-    ],
-    "appr_trend": "down",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-10T14:39:58Z",
-    "arv_estimate": 128300,
-    "arv_status": "SOLD",
-    "arv_sqft": 897,
-    "arv_fetched_at": "2026-12-10T14:39:58Z",
     "stacked": false,
     "score": 9,
     "days_until_sale": 24
@@ -11894,17 +11867,8 @@
     "prop_id": "350711",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 46490
-      },
-      {
-        "year": "2025",
-        "appraised": 48770
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "appraised_value": "46490",
     "annual_taxes": "",
     "land_value": "",
@@ -12444,17 +12408,8 @@
     "prop_id": "149281",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 130010
-      },
-      {
-        "year": "2025",
-        "appraised": 147560
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "appraised_value": "130010",
     "annual_taxes": "",
     "land_value": "",
@@ -12507,17 +12462,8 @@
     "prop_id": "532174",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 2929850
-      },
-      {
-        "year": "2025",
-        "appraised": 2929850
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "appraised_value": "2929850",
     "annual_taxes": "",
     "land_value": "",
@@ -12922,17 +12868,8 @@
     "prop_id": "431286",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 301270
-      },
-      {
-        "year": "2025",
-        "appraised": 314490
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "appraised_value": "301270",
     "annual_taxes": "",
     "land_value": "",
@@ -13845,17 +13782,8 @@
     "prop_id": "638013",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 614020
-      },
-      {
-        "year": "2025",
-        "appraised": 614020
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "stacked": false,
     "score": 9,
     "days_until_sale": 24,
@@ -14493,17 +14421,8 @@
     "prop_id": "441040",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 165950
-      },
-      {
-        "year": "2025",
-        "appraised": 170100
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "stacked": false,
     "score": 9,
     "days_until_sale": 24,
@@ -15849,17 +15768,8 @@
     "prop_id": "519745",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 150440
-      },
-      {
-        "year": "2025",
-        "appraised": 154370
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "appraised_value": "150440",
     "annual_taxes": "",
     "land_value": "",
@@ -17260,17 +17170,8 @@
     "prop_id": "571376",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 153910
-      },
-      {
-        "year": "2025",
-        "appraised": 167050
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "appraised_value": "153910",
     "annual_taxes": "",
     "land_value": "",
@@ -24790,7 +24691,7 @@
     "appr_trend": "flat",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T17:22:31Z",
+    "on_market_checked_at": "2026-12-11T10:25:26Z",
     "arv_estimate": 515285,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 2786,
@@ -24916,7 +24817,7 @@
     "appt_stale": true,
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-12-03T17:22:33Z",
+    "on_market_checked_at": "2026-12-11T10:25:27Z",
     "arv_estimate": 268400,
     "arv_status": "FOR_SALE",
     "arv_sqft": 1136
@@ -24980,7 +24881,7 @@
     "appt_stale": true,
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T17:22:35Z",
+    "on_market_checked_at": "2026-12-11T10:25:28Z",
     "arv_estimate": 164819,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1566,
@@ -25049,7 +24950,7 @@
     "appt_stale": true,
     "on_market": false,
     "on_market_status": "CONTINGENT",
-    "on_market_checked_at": "2026-12-03T17:22:43Z",
+    "on_market_checked_at": "2026-12-11T10:25:35Z",
     "arv_estimate": 287000,
     "arv_status": "CONTINGENT",
     "arv_sqft": 1282,
@@ -25117,7 +25018,7 @@
     "converted_doc_number": "20260900319",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T17:22:45Z",
+    "on_market_checked_at": "2026-12-11T10:25:37Z",
     "arv_estimate": 176323,
     "arv_status": "SOLD",
     "arv_sqft": 1279,
@@ -25244,7 +25145,7 @@
     "appt_stale": true,
     "on_market": true,
     "on_market_status": "FOR_RENT",
-    "on_market_checked_at": "2026-12-03T17:22:47Z",
+    "on_market_checked_at": "2026-12-11T10:25:38Z",
     "arv_estimate": 331090,
     "arv_status": "APPRAISED_FALLBACK",
     "arv_fetched_at": "2026-08-31T23:51:54Z"
@@ -25303,7 +25204,7 @@
     "ghl_pushed_at": "2026-07-20T04:06:51.277Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T18:27:13Z",
+    "on_market_checked_at": "2026-12-11T10:25:40Z",
     "arv_estimate": 247200,
     "arv_status": "SOLD",
     "arv_sqft": 1793,
@@ -25360,7 +25261,7 @@
     "days_until_sale": null,
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T18:27:15Z",
+    "on_market_checked_at": "2026-12-11T10:25:41Z",
     "arv_estimate": 342000,
     "arv_status": "SOLD",
     "arv_sqft": 1651,
@@ -25419,7 +25320,7 @@
     "ghl_pushed_at": "2026-07-20T04:07:50.234Z",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T18:27:17Z",
+    "on_market_checked_at": "2026-12-11T10:25:42Z",
     "arv_estimate": 217300,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1264,
@@ -25476,7 +25377,7 @@
     "days_until_sale": null,
     "on_market": true,
     "on_market_status": "FOR_RENT",
-    "on_market_checked_at": "2026-12-03T18:27:19Z",
+    "on_market_checked_at": "2026-12-11T10:25:45Z",
     "arv_estimate": 237000,
     "arv_status": "FOR_RENT",
     "arv_sqft": null,
@@ -25532,7 +25433,7 @@
     "days_until_sale": null,
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T18:27:21Z",
+    "on_market_checked_at": "2026-12-11T10:25:46Z",
     "arv_estimate": 219426,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1850,
@@ -25644,7 +25545,7 @@
     "days_until_sale": null,
     "on_market": true,
     "on_market_status": "FOR_RENT",
-    "on_market_checked_at": "2026-12-03T18:27:23Z",
+    "on_market_checked_at": "2026-12-11T10:25:49Z",
     "arv_estimate": 237000,
     "arv_status": "FOR_RENT",
     "arv_sqft": null,
@@ -25703,7 +25604,7 @@
     "ghl_pushed_at": "2026-07-20T04:09:16.903Z",
     "on_market": false,
     "on_market_status": "FOR_RENT",
-    "on_market_checked_at": "2026-12-03T18:27:25Z",
+    "on_market_checked_at": "2026-12-11T10:25:50Z",
     "arv_estimate": 185132,
     "arv_status": "SOLD",
     "arv_sqft": 1420,
@@ -25763,7 +25664,7 @@
     "ghl_pushed_at": "2026-07-20T04:09:45.941Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T18:27:27Z",
+    "on_market_checked_at": "2026-12-11T10:25:52Z",
     "arv_estimate": 156000,
     "arv_status": "SOLD",
     "arv_sqft": 900,
@@ -25823,7 +25724,7 @@
     "ghl_id": "olROabUzyOo6HGzX3pdb",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T18:27:29Z",
+    "on_market_checked_at": "2026-12-11T10:25:53Z",
     "arv_estimate": 623000,
     "arv_status": "SOLD",
     "arv_sqft": 3408,
@@ -27688,17 +27589,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 75000
-      },
-      {
-        "year": "2025",
-        "appraised": 75000
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-18T20:06:51.313Z",
     "ghl_id": "uoJEpDGWHQYAFDyEXqYF"
@@ -27907,17 +27799,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 75000
-      },
-      {
-        "year": "2025",
-        "appraised": 79840
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-10T19:05:21.025Z",
     "ghl_id": "s2v4T9WmQ4RSUQgdSFPD"
@@ -28875,17 +28758,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 200490
-      },
-      {
-        "year": "2025",
-        "appraised": 200490
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-12-03T20:01:01Z",
@@ -29098,17 +28972,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 88840
-      },
-      {
-        "year": "2025",
-        "appraised": 98230
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market_checked_at": "2026-10-15T18:24:47Z",
     "days_until_sale": null,
     "ghl_pushed": true,
@@ -29612,17 +29477,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 177760
-      },
-      {
-        "year": "2025",
-        "appraised": 187000
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "days_until_sale": null,
     "on_market": false,
     "on_market_status": "OFF_MARKET",
@@ -30274,17 +30130,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 101410
-      },
-      {
-        "year": "2025",
-        "appraised": 115730
-      }
-    ],
-    "appr_trend": "down"
+    "appr_history": [],
+    "appr_trend": ""
   },
   {
     "doc_number": "VBP-1422-S-SAINT-MARYS-ST-78210",
@@ -30570,17 +30417,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 121290
-      },
-      {
-        "year": "2025",
-        "appraised": 136130
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-18T20:06:31.468Z",
     "ghl_id": "hUsIo2aZog7dgNujrTjZ"
@@ -32803,17 +32641,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 160010
-      },
-      {
-        "year": "2025",
-        "appraised": 176590
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-10T19:05:34.937Z",
     "ghl_id": "yJNd2INvQMtUpURxI59J"
@@ -32874,17 +32703,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 197410
-      },
-      {
-        "year": "2025",
-        "appraised": 218170
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-18T20:06:23.862Z",
     "ghl_id": "AbbtQQsIapSCLZayNgG0"
@@ -32949,17 +32769,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 96340
-      },
-      {
-        "year": "2025",
-        "appraised": 100090
-      }
-    ],
-    "appr_trend": "down"
+    "appr_history": [],
+    "appr_trend": ""
   },
   {
     "doc_number": "VBP-114-E-MAIN-PLAZA-78204",
@@ -62574,17 +62385,8 @@
     "stacked": false,
     "score": 8,
     "days_until_sale": null,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 2539170
-      },
-      {
-        "year": "2025",
-        "appraised": 2515470
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market": true,
     "on_market_status": "PENDING",
     "on_market_checked_at": "2026-09-11T03:25:16Z",
@@ -62627,17 +62429,8 @@
     "stacked": false,
     "score": 8,
     "days_until_sale": null,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 102640
-      },
-      {
-        "year": "2025",
-        "appraised": 102640
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-08-06T00:28:02.351Z",
     "on_market": true,
@@ -64390,17 +64183,8 @@
     "prop_id": "313850",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 173990
-      },
-      {
-        "year": "2025",
-        "appraised": 199540
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "appraised_value": "173990",
     "annual_taxes": "",
     "land_value": "",
@@ -66021,17 +65805,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 251110
-      },
-      {
-        "year": "2025",
-        "appraised": 251110
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market_checked_at": "2026-11-25T18:49:17Z",
     "appt_converted": false,
     "appt_stale": false
@@ -66246,17 +66021,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 1225000
-      },
-      {
-        "year": "2025",
-        "appraised": 1313000
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market_checked_at": "2026-11-07T19:32:23Z",
     "appt_converted": false,
     "appt_stale": false
@@ -67439,17 +67205,8 @@
     "stacked": false,
     "score": 6,
     "days_until_sale": null,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 145270
-      },
-      {
-        "year": "2025",
-        "appraised": 148470
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-08-06T00:29:19.544Z",
     "ghl_id": "fenLlkrQN6iM3dXvhYRE",
@@ -73934,17 +73691,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 280000
-      },
-      {
-        "year": "2025",
-        "appraised": 285000
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market_checked_at": "2026-10-28T20:19:38Z",
     "appt_converted": false,
     "appt_stale": true
@@ -74046,17 +73794,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 189250
-      },
-      {
-        "year": "2025",
-        "appraised": 211800
-      }
-    ],
-    "appr_trend": "down",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market": true,
     "on_market_status": "FOR_SALE",
     "on_market_checked_at": "2026-10-24T18:00:35Z",
@@ -74171,17 +73910,8 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [
-      {
-        "year": "2026",
-        "appraised": 141280
-      },
-      {
-        "year": "2025",
-        "appraised": 142660
-      }
-    ],
-    "appr_trend": "flat",
+    "appr_history": [],
+    "appr_trend": "",
     "on_market_checked_at": "2026-10-22T19:15:19Z",
     "appt_converted": false,
     "appt_stale": true
