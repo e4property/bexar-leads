@@ -139,8 +139,17 @@
     "appraised_value": "37910",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 37910
+      },
+      {
+        "year": "2025",
+        "appraised": 42180
+      }
+    ],
+    "appr_trend": "down",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-12-10T14:40:08Z",
@@ -509,8 +518,17 @@
     "appraised_value": "62050",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 62050
+      },
+      {
+        "year": "2025",
+        "appraised": 62050
+      }
+    ],
+    "appr_trend": "flat",
     "on_market_checked_at": "2026-12-10T14:40:20Z",
     "stacked": false,
     "score": 10,
@@ -550,8 +568,17 @@
     "appraised_value": "167520",
     "annual_taxes": "",
     "land_value": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 167520
+      },
+      {
+        "year": "2025",
+        "appraised": 170730
+      }
+    ],
+    "appr_trend": "flat",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-12-10T14:40:21Z",
@@ -11867,8 +11894,17 @@
     "prop_id": "350711",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 46490
+      },
+      {
+        "year": "2025",
+        "appraised": 48770
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "46490",
     "annual_taxes": "",
     "land_value": "",
@@ -12408,8 +12444,17 @@
     "prop_id": "149281",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 130010
+      },
+      {
+        "year": "2025",
+        "appraised": 147560
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "130010",
     "annual_taxes": "",
     "land_value": "",
@@ -12462,8 +12507,17 @@
     "prop_id": "532174",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 2929850
+      },
+      {
+        "year": "2025",
+        "appraised": 2929850
+      }
+    ],
+    "appr_trend": "flat",
     "appraised_value": "2929850",
     "annual_taxes": "",
     "land_value": "",
@@ -12868,8 +12922,17 @@
     "prop_id": "431286",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 301270
+      },
+      {
+        "year": "2025",
+        "appraised": 314490
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "301270",
     "annual_taxes": "",
     "land_value": "",
@@ -13782,8 +13845,17 @@
     "prop_id": "638013",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 614020
+      },
+      {
+        "year": "2025",
+        "appraised": 614020
+      }
+    ],
+    "appr_trend": "flat",
     "stacked": false,
     "score": 9,
     "days_until_sale": 24,
@@ -14421,8 +14493,17 @@
     "prop_id": "441040",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 165950
+      },
+      {
+        "year": "2025",
+        "appraised": 170100
+      }
+    ],
+    "appr_trend": "down",
     "stacked": false,
     "score": 9,
     "days_until_sale": 24,
@@ -15768,8 +15849,17 @@
     "prop_id": "519745",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 150440
+      },
+      {
+        "year": "2025",
+        "appraised": 154370
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "150440",
     "annual_taxes": "",
     "land_value": "",
@@ -17170,8 +17260,17 @@
     "prop_id": "571376",
     "deed_date": "",
     "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 153910
+      },
+      {
+        "year": "2025",
+        "appraised": 167050
+      }
+    ],
+    "appr_trend": "down",
     "appraised_value": "153910",
     "annual_taxes": "",
     "land_value": "",
@@ -21712,6 +21811,64 @@
     "days_until_sale": 80
   },
   {
+    "type": "NOF",
+    "address": "7506 BRANCHING PEAK",
+    "owner": "WILSON GARY D & DELEON CATALINA",
+    "mail_addr": "7506 BRANCHING PEAK SAN ANTONIO, TX 78244-2282",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "20270100191",
+    "ps_doc_id": "",
+    "year": "2026",
+    "month": "12",
+    "city": "SAN ANTONIO",
+    "zip": "78244",
+    "school_dist": "",
+    "date_filed": "12/2026",
+    "date_recorded": "12/10/2026",
+    "sale_date": "03/02/2027",
+    "run_ts": "2026-12-10T23:14:42Z",
+    "flags": [
+      "HAS SALE DATE"
+    ],
+    "source": "publicsearch",
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "sale_date_arcgis": "",
+    "tenure_years": 9,
+    "tenure_score_bonus": 5,
+    "prop_id": "313850",
+    "deed_date": "11/13/2017",
+    "last_sale_amt": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 173990
+      },
+      {
+        "year": "2025",
+        "appraised": 199540
+      }
+    ],
+    "appr_trend": "down",
+    "appraised_value": "173990",
+    "annual_taxes": "",
+    "land_value": "",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-10T23:39:14Z",
+    "arv_estimate": 182500,
+    "arv_status": "SOLD",
+    "arv_sqft": 1372,
+    "arv_fetched_at": "2026-12-10T23:39:14Z",
+    "stacked": false,
+    "score": 10,
+    "days_until_sale": 80
+  },
+  {
     "doc_number": "20260234921",
     "ps_doc_id": "",
     "type": "APPT",
@@ -25784,7 +25941,7 @@
     "ghl_pushed_at": "2026-07-20T04:12:02.016Z",
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-12-03T18:27:30Z",
+    "on_market_checked_at": "2026-12-11T13:54:13Z",
     "arv_estimate": 89079,
     "arv_status": "FOR_SALE",
     "arv_sqft": null,
@@ -25951,7 +26108,7 @@
     "appr_trend": "down",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T18:27:32Z",
+    "on_market_checked_at": "2026-12-11T13:54:14Z",
     "arv_estimate": 136132,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1200,
@@ -26166,7 +26323,7 @@
     "ghl_pushed_at": "2026-07-20T04:16:30.092Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T18:27:34Z",
+    "on_market_checked_at": "2026-12-11T13:54:16Z",
     "arv_estimate": 167000,
     "arv_status": "SOLD",
     "arv_sqft": 1050,
@@ -26226,7 +26383,7 @@
     "ghl_pushed_at": "2026-07-20T04:17:37.076Z",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T18:27:36Z",
+    "on_market_checked_at": "2026-12-11T13:54:17Z",
     "arv_estimate": 107700,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 624,
@@ -26339,7 +26496,7 @@
     "ghl_pushed_at": "2026-06-16T22:22:18.670Z",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T18:27:38Z",
+    "on_market_checked_at": "2026-12-11T13:54:19Z",
     "arv_estimate": 85015,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 756,
@@ -26399,7 +26556,7 @@
     "ghl_pushed_at": "2026-07-20T04:20:09.137Z",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T18:27:40Z",
+    "on_market_checked_at": "2026-12-11T13:54:20Z",
     "arv_estimate": 168700,
     "arv_status": "FOR_SALE",
     "arv_sqft": 1061,
@@ -26457,7 +26614,7 @@
     "ghl_pushed_at": "2026-07-20T04:20:53.008Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T19:10:04Z",
+    "on_market_checked_at": "2026-12-11T13:54:22Z",
     "arv_estimate": 90000,
     "arv_status": "SOLD",
     "arv_sqft": null,
@@ -26614,7 +26771,7 @@
     "appr_trend": "flat",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T19:10:06Z",
+    "on_market_checked_at": "2026-12-11T13:54:23Z",
     "arv_estimate": 334268,
     "arv_status": "SOLD",
     "arv_sqft": 2225,
@@ -26676,7 +26833,7 @@
     "ghl_pushed_at": "2026-07-20T04:22:28.528Z",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T19:10:08Z",
+    "on_market_checked_at": "2026-12-11T13:54:25Z",
     "arv_estimate": 240764,
     "arv_status": "SOLD",
     "arv_sqft": 1732,
@@ -26733,7 +26890,7 @@
     "appr_trend": "down",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T19:10:09Z",
+    "on_market_checked_at": "2026-12-11T13:54:26Z",
     "arv_estimate": 200044,
     "arv_status": "SOLD",
     "arv_sqft": 1487,
@@ -26799,7 +26956,7 @@
     "appr_trend": "down",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T19:10:11Z",
+    "on_market_checked_at": "2026-12-11T13:54:28Z",
     "arv_estimate": 547423,
     "arv_status": "SOLD",
     "arv_sqft": 3615
@@ -26855,7 +27012,7 @@
     "ps_doc_id": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-03T19:10:13Z",
+    "on_market_checked_at": "2026-12-11T13:54:29Z",
     "arv_estimate": 207900,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 1238,
@@ -26928,7 +27085,7 @@
     "ps_doc_id": "",
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-12-03T19:10:22Z",
+    "on_market_checked_at": "2026-12-11T13:54:35Z",
     "arv_estimate": 284595,
     "arv_status": "FOR_SALE",
     "arv_sqft": 2128,
@@ -27001,7 +27158,7 @@
     "ps_doc_id": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T19:10:23Z",
+    "on_market_checked_at": "2026-12-11T13:54:36Z",
     "arv_estimate": 475470,
     "arv_status": "SOLD",
     "arv_sqft": 2060,
@@ -27214,7 +27371,7 @@
     "ps_doc_id": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-03T19:10:25Z",
+    "on_market_checked_at": "2026-12-11T13:54:38Z",
     "arv_estimate": 141600,
     "arv_status": "SOLD",
     "arv_sqft": 1416,
@@ -27589,8 +27746,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 75000
+      },
+      {
+        "year": "2025",
+        "appraised": 75000
+      }
+    ],
+    "appr_trend": "flat",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-18T20:06:51.313Z",
     "ghl_id": "uoJEpDGWHQYAFDyEXqYF"
@@ -27799,8 +27965,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 75000
+      },
+      {
+        "year": "2025",
+        "appraised": 79840
+      }
+    ],
+    "appr_trend": "down",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-10T19:05:21.025Z",
     "ghl_id": "s2v4T9WmQ4RSUQgdSFPD"
@@ -28758,8 +28933,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 200490
+      },
+      {
+        "year": "2025",
+        "appraised": 200490
+      }
+    ],
+    "appr_trend": "flat",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
     "on_market_checked_at": "2026-12-03T20:01:01Z",
@@ -28972,8 +29156,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 88840
+      },
+      {
+        "year": "2025",
+        "appraised": 98230
+      }
+    ],
+    "appr_trend": "down",
     "on_market_checked_at": "2026-10-15T18:24:47Z",
     "days_until_sale": null,
     "ghl_pushed": true,
@@ -29477,8 +29670,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 177760
+      },
+      {
+        "year": "2025",
+        "appraised": 187000
+      }
+    ],
+    "appr_trend": "down",
     "days_until_sale": null,
     "on_market": false,
     "on_market_status": "OFF_MARKET",
@@ -30130,8 +30332,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": ""
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 101410
+      },
+      {
+        "year": "2025",
+        "appraised": 115730
+      }
+    ],
+    "appr_trend": "down"
   },
   {
     "doc_number": "VBP-1422-S-SAINT-MARYS-ST-78210",
@@ -30417,8 +30628,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 121290
+      },
+      {
+        "year": "2025",
+        "appraised": 136130
+      }
+    ],
+    "appr_trend": "down",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-18T20:06:31.468Z",
     "ghl_id": "hUsIo2aZog7dgNujrTjZ"
@@ -32641,8 +32861,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 160010
+      },
+      {
+        "year": "2025",
+        "appraised": 176590
+      }
+    ],
+    "appr_trend": "down",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-10T19:05:34.937Z",
     "ghl_id": "yJNd2INvQMtUpURxI59J"
@@ -32703,8 +32932,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 197410
+      },
+      {
+        "year": "2025",
+        "appraised": 218170
+      }
+    ],
+    "appr_trend": "down",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-02-18T20:06:23.862Z",
     "ghl_id": "AbbtQQsIapSCLZayNgG0"
@@ -32769,8 +33007,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": ""
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 96340
+      },
+      {
+        "year": "2025",
+        "appraised": 100090
+      }
+    ],
+    "appr_trend": "down"
   },
   {
     "doc_number": "VBP-114-E-MAIN-PLAZA-78204",
@@ -62385,8 +62632,17 @@
     "stacked": false,
     "score": 8,
     "days_until_sale": null,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 2539170
+      },
+      {
+        "year": "2025",
+        "appraised": 2515470
+      }
+    ],
+    "appr_trend": "flat",
     "on_market": true,
     "on_market_status": "PENDING",
     "on_market_checked_at": "2026-09-11T03:25:16Z",
@@ -62429,8 +62685,17 @@
     "stacked": false,
     "score": 8,
     "days_until_sale": null,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 102640
+      },
+      {
+        "year": "2025",
+        "appraised": 102640
+      }
+    ],
+    "appr_trend": "flat",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-08-06T00:28:02.351Z",
     "on_market": true,
@@ -64152,55 +64417,6 @@
   },
   {
     "type": "NOF",
-    "address": "7506 BRANCHING PEAK",
-    "owner": "WILSON GARY D & DELEON CATALINA",
-    "mail_addr": "7506 BRANCHING PEAK SAN ANTONIO, TX 78244-2282",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "20270100191",
-    "ps_doc_id": "",
-    "year": "2026",
-    "month": "12",
-    "city": "SAN ANTONIO",
-    "zip": "78244",
-    "school_dist": "",
-    "date_filed": "12/2026",
-    "date_recorded": "12/10/2026",
-    "sale_date": "03/02/2027",
-    "run_ts": "2026-12-10T23:14:42Z",
-    "flags": [
-      "HAS SALE DATE"
-    ],
-    "source": "publicsearch",
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "sale_date_arcgis": "",
-    "tenure_years": null,
-    "tenure_score_bonus": 0,
-    "prop_id": "313850",
-    "deed_date": "",
-    "last_sale_amt": "",
-    "appr_history": [],
-    "appr_trend": "",
-    "appraised_value": "173990",
-    "annual_taxes": "",
-    "land_value": "",
-    "on_market": false,
-    "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-10T23:39:14Z",
-    "arv_estimate": 182500,
-    "arv_status": "SOLD",
-    "arv_sqft": 1372,
-    "arv_fetched_at": "2026-12-10T23:39:14Z",
-    "stacked": false,
-    "score": 7,
-    "days_until_sale": 80
-  },
-  {
-    "type": "NOF",
     "address": "10530 BRANCH POST",
     "owner": "BROWN JIM R & KATHY R",
     "mail_addr": "10530 BRANCH POST SAN ANTONIO, TX 78245-2446",
@@ -65805,8 +66021,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 251110
+      },
+      {
+        "year": "2025",
+        "appraised": 251110
+      }
+    ],
+    "appr_trend": "flat",
     "on_market_checked_at": "2026-11-25T18:49:17Z",
     "appt_converted": false,
     "appt_stale": false
@@ -66021,8 +66246,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 1225000
+      },
+      {
+        "year": "2025",
+        "appraised": 1313000
+      }
+    ],
+    "appr_trend": "down",
     "on_market_checked_at": "2026-11-07T19:32:23Z",
     "appt_converted": false,
     "appt_stale": false
@@ -67205,8 +67439,17 @@
     "stacked": false,
     "score": 6,
     "days_until_sale": null,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 145270
+      },
+      {
+        "year": "2025",
+        "appraised": 148470
+      }
+    ],
+    "appr_trend": "down",
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-08-06T00:29:19.544Z",
     "ghl_id": "fenLlkrQN6iM3dXvhYRE",
@@ -73691,8 +73934,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 280000
+      },
+      {
+        "year": "2025",
+        "appraised": 285000
+      }
+    ],
+    "appr_trend": "flat",
     "on_market_checked_at": "2026-10-28T20:19:38Z",
     "appt_converted": false,
     "appt_stale": true
@@ -73794,8 +74046,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 189250
+      },
+      {
+        "year": "2025",
+        "appraised": 211800
+      }
+    ],
+    "appr_trend": "down",
     "on_market": true,
     "on_market_status": "FOR_SALE",
     "on_market_checked_at": "2026-10-24T18:00:35Z",
@@ -73910,8 +74171,17 @@
     "last_sale_amt": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "appr_history": [],
-    "appr_trend": "",
+    "appr_history": [
+      {
+        "year": "2026",
+        "appraised": 141280
+      },
+      {
+        "year": "2025",
+        "appraised": 142660
+      }
+    ],
+    "appr_trend": "flat",
     "on_market_checked_at": "2026-10-22T19:15:19Z",
     "appt_converted": false,
     "appt_stale": true
