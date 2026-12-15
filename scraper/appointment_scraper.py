@@ -598,6 +598,11 @@ def scrape_appointments(known_docs, get_driver_fn, run_timestamp, days_back=30,
                 # values (30/5/3) so its normal, much-less-bursty usage is
                 # unaffected; the backfill passes larger values instead.
                 log.warning(f"Appointment timeout offset={offset}: {e}")
+                title = (driver.title or "").lower()
+                if "attention required" in title or "just a moment" in title:
+                    log.warning(f"BLOCKED by clerk site ('{driver.title}') — stopping, not retrying")
+                    print("::warning::Clerk site blocked the appointment scraper", flush=True)
+                    break
                 consecutive_empty += 1
                 if consecutive_empty >= max_page_retries:
                     log.info(f"{max_page_retries} consecutive timeouts — stopping appointment scrape")

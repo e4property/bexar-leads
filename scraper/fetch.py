@@ -126,7 +126,23 @@ KEEP_DAYS     = 90
 CHUNK_DAYS    = 2
 PAGE_TIMEOUT  = 180
 CUTOFF_DATE   = TODAY_NAIVE - timedelta(days=KEEP_DAYS)
-DOC_FETCH_LIMIT = 8    # max leads to OCR for loan/lender detail per run -- was 20, but each lead can
+# Set when the clerk site serves its bot-block page. We respect the block: no
+# retries, no login, no doc lookups -- the run carries on with the county's own
+# open-data layers instead of waiting out timeouts.
+PS_BLOCKED    = False
+
+
+def block_page(driver, waited=0):
+    """True if the clerk site is showing its block page instead of results."""
+    try:
+        title = (driver.title or "").lower()
+    except Exception:
+        return False
+    # "Just a moment" can clear on its own, so only call it a block after 60s.
+    return "attention required" in title or ("just a moment" in title and waited > 60)
+
+
+DOC_FETCH_LIMIT = 8   # max leads to OCR for loan/lender detail per run -- was 20, but each lead can
                         # need a page load + screenshot + tesseract OCR + a second page hop, and a run
                         # hit the 90-min workflow timeout and got killed (2026-08-19, 106 min elapsed,
                         # nothing deployed) with this cap at 20. Trading backlog speed for runs that
@@ -449,18 +465,26 @@ def scrape_chunk(driver, known_docs, start_dt, end_dt):
                     except Exception:
                         pass
                     driver.get(url)
-                    WebDriverWait(driver, PAGE_TIMEOUT).until(
+                    started = time.time()
+                    state = WebDriverWait(driver, PAGE_TIMEOUT).until(
                         lambda d: (
                             d.find_elements(By.CSS_SELECTOR, "table tbody tr") or
                             d.find_elements(By.CSS_SELECTOR, "td.col-3") or
-                            d.find_elements(By.XPATH, "//h1[contains(text(),'No Results')]")
+                            d.find_elements(By.XPATH, "//h1[contains(text(),'No Results')]") or
+                            ("blocked" if block_page(d, time.time() - started) else False)
                         )
                     )
+                    if state == "blocked":
+                        global PS_BLOCKED
+                        PS_BLOCKED = True
+                        log.warning(f"    BLOCKED by clerk site ('{driver.title}') — not retrying")
+                        print("::warning::Clerk site blocked the scraper; this run used county open data only", flush=True)
+                        break
                     time.sleep(1.5)
                     loaded = True
                     break
                 except Exception as e:
-                    log.info(f"    Page load error attempt {attempt+1}: {e}")
+                    log.info(f"    Page load error attempt {attempt+1} (title='{driver.title}'): {e}")
                     if attempt == 0:
                         time.sleep(5)
         else:
@@ -3248,7 +3272,7 @@ if __name__ == "__main__":
     log.info("=" * 60)
     log.info("Bexar County Lead Scraper v28.39 (Hybrid)")
     log.info(f"Primary:   PublicSearch.us ({KEEP_DAYS}d window, single wide-range pass, {PAGE_TIMEOUT}s timeout)")
-    log.info(f"Secondary: ArcGIS weekly backfill = {IS_SUNDAY}")
+    log.info("Secondary: county ArcGIS foreclosure layer (every run)")
     log.info(f"Tertiary:  Code Enforcement 311 ({len(CE_CATEGORIES)} categories, {KEEP_DAYS}d window)")
     log.info(f"Doc fetch: OCR loan/lender detail (backfill-eligible, cap={DOC_FETCH_LIMIT})")
     log.info(f"Tenure:    scoring active — 15+yr=+25pts, 10-14yr=+15pts, 5-9yr=+5pts")
@@ -3292,6 +3316,8 @@ if __name__ == "__main__":
     # ── Step 1b: Doc detail fetch ─────────────────────────────────────────────
     doc_driver = None
     try:
+        if PS_BLOCKED:
+            raise RuntimeError("skipped, clerk site is blocking the scraper")
         doc_driver = get_driver()
         # v28.39: login_publicsearch() existed but was never actually called
         # anywhere in this file -- confirmed live 2026-08-20: every single
@@ -3316,11 +3342,11 @@ if __name__ == "__main__":
             except Exception:
                 pass
 
-    # ── Step 2: ArcGIS weekly backfill (Sundays only) ────────────────────────
-    arcgis_records = []
-    if IS_SUNDAY:
-        arcgis_records = fetch_arcgis_backfill(known_docs)
-        log.info(f"ArcGIS backfill added {len(arcgis_records)} records")
+    # ── Step 2: county's official foreclosure layer (every run) ──────────────
+    # Was Sundays only; it is the source that still works when the clerk site
+    # blocks us, so new county postings should land the same day.
+    arcgis_records = fetch_arcgis_backfill(known_docs)
+    log.info(f"ArcGIS backfill added {len(arcgis_records)} records")
 
     # ── Step 2b: county tax-sale layer (every run; ~20 records) ──────────────
     tax_records = []
