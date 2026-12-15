@@ -854,6 +854,52 @@ def scrape_publicsearch(known_docs):
     return all_records
 
 
+def load_manual_clerk_imports(known_docs):
+    """Foreclosure rows read by hand from the clerk site (data/clerk_import/*.tsv).
+
+    The clerk site blocks the robot, so rows a person (or an assistant working in
+    their own browser) read off the site are dropped here as doc;recorded;sale;address
+    and flow through the normal pipeline (owner lookup, values, scoring) like any
+    other new publicsearch record. Already-known doc numbers are skipped, so
+    leaving old files in place is harmless.
+    """
+    import glob
+    out = []
+    for path in sorted(glob.glob(os.path.join("data", "clerk_import", "*.tsv"))):
+        added = 0
+        try:
+            with open(path, encoding="utf-8") as f:
+                for line in f:
+                    parts = [p.strip() for p in line.rstrip("\n").split(";", 3)]
+                    if len(parts) != 4 or not parts[0] or parts[0] in known_docs:
+                        continue
+                    doc, recorded, sale, address_raw = parts
+                    rec_date = parse_recorded_date(recorded)
+                    if rec_date and rec_date < CUTOFF_DATE:
+                        continue
+                    city, zip_code = parse_city_zip(address_raw)
+                    month, year = parse_month_year(recorded)
+                    out.append({
+                        "type": "NOF", "address": clean_address(address_raw), "owner": "",
+                        "mail_addr": "", "absentee": False, "duplicate": False, "is_new": True,
+                        "doc_number": doc, "ps_doc_id": "", "year": year, "month": month,
+                        "city": city, "zip": zip_code, "school_dist": "",
+                        "date_filed": f"{month}/{year}".strip("/"), "date_recorded": recorded,
+                        "sale_date": "" if sale in ("N/A", "") else sale,
+                        "run_ts": RUN_TIMESTAMP, "flags": [], "source": "publicsearch",
+                        "lender": "", "loan_amount": "", "loan_date": "", "trustee": "",
+                        "sale_date_arcgis": "", "tenure_years": None, "tenure_score_bonus": 0,
+                        "prop_id": "", "deed_date": "", "last_sale_amt": "",
+                        "appr_history": [], "appr_trend": "",
+                    })
+                    known_docs.add(doc)
+                    added += 1
+        except Exception as e:
+            log.warning(f"Manual clerk import {path}: {e}")
+        log.info(f"Manual clerk import {os.path.basename(path)}: {added} new records")
+    return out
+
+
 LIEN_RECORD_DEFAULTS = {
     "year": "", "month": "", "school_dist": "", "date_filed": "",
     "date_recorded": "", "sale_date_arcgis": "", "tenure_years": None,
@@ -3285,6 +3331,7 @@ if __name__ == "__main__":
 
     # ── Step 1: PublicSearch chunked scrape ───────────────────────────────────
     new_records = scrape_publicsearch(known_docs)
+    new_records += load_manual_clerk_imports(known_docs)
 
     # 2026-09-16: Mechanics Lien scraping removed per user decision -- live
     # results after a week of real leads showed mechanics liens skew toward
