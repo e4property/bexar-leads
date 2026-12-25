@@ -29733,7 +29733,7 @@
   {
     "type": "NOF",
     "address": "111 NANCY",
-    "owner": "",
+    "owner": "Burwood Realty 2 LLC",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -29750,7 +29750,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-15T13:58:54Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE",
       "AUCTION SOON",
       "URGENT"
@@ -29763,7 +29762,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "373315.0",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -29771,12 +29770,13 @@
     "stacked": false,
     "score": 4,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T18:53:26Z"
+    "on_market_checked_at": "2026-12-15T18:53:26Z",
+    "appraised_value": 52100
   },
   {
     "type": "NOF",
     "address": "227 BUSTILLOS DR",
-    "owner": "",
+    "owner": "Burwood Realty 2 LLC",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -29793,7 +29793,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-15T13:58:54Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE",
       "AUCTION SOON",
       "URGENT"
@@ -29806,7 +29805,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "398238.0",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -29814,12 +29813,13 @@
     "stacked": false,
     "score": 4,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T18:53:27Z"
+    "on_market_checked_at": "2026-12-15T18:53:27Z",
+    "appraised_value": 85000
   },
   {
     "type": "NOF",
     "address": "1121 W HILDEBRAND AVE",
-    "owner": "",
+    "owner": "Burwood Realty 2 LLC",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -29836,7 +29836,6 @@
     "sale_date": "01/05/2027",
     "run_ts": "2026-12-15T13:58:54Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE",
       "AUCTION SOON",
       "URGENT"
@@ -29849,7 +29848,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "154563.0",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -29857,7 +29856,8 @@
     "stacked": false,
     "score": 4,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T18:53:34Z"
+    "on_market_checked_at": "2026-12-15T18:53:34Z",
+    "appraised_value": 125700
   },
   {
     "type": "NOF",
@@ -92070,7 +92070,7 @@
   {
     "type": "NOF",
     "address": "430 FRIDELL ST",
-    "owner": "",
+    "owner": "Burwood Realty 2 LLC",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -92087,7 +92087,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-23T15:02:27Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -92098,7 +92097,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "457238.0",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -92112,12 +92111,13 @@
     "arv_estimate": 202300,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 2154,
-    "arv_fetched_at": "2026-12-23T20:39:49Z"
+    "arv_fetched_at": "2026-12-23T20:39:49Z",
+    "appraised_value": 142000
   },
   {
     "type": "NOF",
     "address": "2715 MISTY SPRAY DR",
-    "owner": "",
+    "owner": "Burwood Realty 2 LLC",
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
@@ -92134,7 +92134,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-16T14:38:59Z",
     "flags": [
-      "NO OWNER",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -92145,7 +92144,7 @@
     "sale_date_arcgis": "",
     "tenure_years": null,
     "tenure_score_bonus": 0,
-    "prop_id": "",
+    "prop_id": "525013.0",
     "deed_date": "",
     "last_sale_amt": "",
     "appr_history": [],
@@ -92159,7 +92158,8 @@
     "arv_estimate": 121000,
     "arv_status": "SOLD",
     "arv_sqft": 894,
-    "arv_fetched_at": "2026-12-17T14:31:05Z"
+    "arv_fetched_at": "2026-12-17T14:31:05Z",
+    "appraised_value": 100000
   },
   {
     "type": "NOF",
