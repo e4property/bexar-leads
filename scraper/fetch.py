@@ -354,22 +354,7 @@ def get_driver():
     opts.add_argument("--disable-dev-shm-usage")
     opts.add_argument("--disable-gpu")
     opts.add_argument("--window-size=1920,1080")
-    # 2026-10-01: testing whether these automation-masking flags are
-    # themselves the tell -- headed mode alone (SELENIUM_HEADLESS=false)
-    # did NOT fix SUSPICIOUS STOP either, ruling out plain headless
-    # detection too. A real, unmodified browser (every manual test this
-    # session) never has a spoofed UA or these specific flags; some sites
-    # fingerprint the inconsistencies THEY introduce as more suspicious
-    # than an honest automated session. Gated the same way as
-    # SELENIUM_HEADLESS so a reverted/cloud run keeps the original
-    # masking behavior.
-    if os.environ.get("SELENIUM_PLAIN", "false").lower() != "true":
-        opts.add_argument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36")
-        opts.add_argument("--disable-blink-features=AutomationControlled")
-        opts.add_experimental_option("excludeSwitches", ["enable-automation"])
-        opts.add_experimental_option("useAutomationExtension", False)
-    opts.add_argument("--disable-web-security")
-    opts.add_argument("--allow-running-insecure-content")
+    # The browser says what it is: no disguise flags and no made-up user-agent.
 
     try:
         from selenium.webdriver.chrome.service import Service as ChromeService
@@ -379,14 +364,6 @@ def get_driver():
     except Exception:
         driver = webdriver.Chrome(options=opts)
 
-    driver.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {
-        "source": """
-            Object.defineProperty(navigator, 'webdriver', {get: () => undefined});
-            Object.defineProperty(navigator, 'plugins', {get: () => [1,2,3]});
-            Object.defineProperty(navigator, 'languages', {get: () => ['en-US','en']});
-            window.chrome = {runtime: {}};
-        """
-    })
     return driver
 
 
