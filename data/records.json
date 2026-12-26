@@ -213,7 +213,7 @@
     "appr_trend": "flat",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-10T14:40:10Z",
+    "on_market_checked_at": "2026-12-26T17:32:33Z",
     "stacked": false,
     "score": 10,
     "days_until_sale": 10
@@ -1433,7 +1433,13 @@
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T15:18:27Z"
+    "on_market_checked_at": "2026-12-26T17:34:23Z",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 184500,
+    "arv_status": "SOLD",
+    "arv_sqft": 1169,
+    "arv_fetched_at": "2026-12-26T17:34:23Z"
   },
   {
     "type": "NOF",
@@ -2146,10 +2152,16 @@
     "appraised_value": "183500",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-07T15:12:32Z",
+    "on_market_checked_at": "2026-12-26T17:35:44Z",
     "stacked": false,
     "score": 10,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 155800,
+    "arv_status": "SOLD",
+    "arv_sqft": 1220,
+    "arv_fetched_at": "2026-12-26T17:35:44Z"
   },
   {
     "type": "NOF",
@@ -3089,13 +3101,19 @@
     "appraised_value": "159880",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-11-23T16:09:28Z",
+    "on_market_checked_at": "2026-12-26T18:29:13Z",
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
     "ghl_pushed": true,
     "ghl_pushed_at": "2026-11-23T16:27:20.728Z",
-    "ghl_id": "V1LSbUb8HDimisde3in1"
+    "ghl_id": "V1LSbUb8HDimisde3in1",
+    "on_market": false,
+    "on_market_status": "OFF_MARKET",
+    "arv_estimate": 246700,
+    "arv_status": "OFF_MARKET",
+    "arv_sqft": null,
+    "arv_fetched_at": "2026-12-26T18:29:13Z"
   },
   {
     "type": "NOF",
@@ -3275,10 +3293,16 @@
     "appraised_value": "330000",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-11-23T16:09:40Z",
+    "on_market_checked_at": "2026-12-26T18:29:55Z",
     "stacked": false,
     "score": 10,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 349084,
+    "arv_status": "SOLD",
+    "arv_sqft": 4274,
+    "arv_fetched_at": "2026-12-26T18:29:55Z"
   },
   {
     "type": "NOF",
@@ -7146,7 +7170,13 @@
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-10-01T23:58:37Z"
+    "on_market_checked_at": "2026-12-26T17:40:00Z",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 186000,
+    "arv_status": "SOLD",
+    "arv_sqft": 1413,
+    "arv_fetched_at": "2026-12-26T17:40:00Z"
   },
   {
     "type": "NOF",
@@ -11376,12 +11406,18 @@
       }
     ],
     "appr_trend": "flat",
-    "on_market_checked_at": "2026-12-01T22:24:17Z",
+    "on_market_checked_at": "2026-12-26T17:44:06Z",
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
     "appraised_value": "65510",
-    "owner_source": "county clerk foreclosure list address + county appraisal record"
+    "owner_source": "county clerk foreclosure list address + county appraisal record",
+    "on_market": false,
+    "on_market_status": "OFF_MARKET",
+    "arv_estimate": 394000,
+    "arv_status": "OFF_MARKET",
+    "arv_sqft": null,
+    "arv_fetched_at": "2026-12-26T17:44:06Z"
   },
   {
     "type": "NOF",
@@ -11429,7 +11465,7 @@
       }
     ],
     "appr_trend": "flat",
-    "on_market_checked_at": "2026-11-23T16:09:27Z",
+    "on_market_checked_at": "2026-12-26T17:44:09Z",
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
@@ -11438,7 +11474,13 @@
     "ghl_id": "oaSmm85RVvGbMVFMjaDg",
     "dash_has_phone": true,
     "appraised_value": "211450",
-    "owner_source": "county clerk foreclosure list address + county appraisal record"
+    "owner_source": "county clerk foreclosure list address + county appraisal record",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 219400,
+    "arv_status": "SOLD",
+    "arv_sqft": 1459,
+    "arv_fetched_at": "2026-12-26T17:44:09Z"
   },
   {
     "type": "NOF",
@@ -11486,12 +11528,18 @@
       }
     ],
     "appr_trend": "down",
-    "on_market_checked_at": "2026-10-22T23:11:37Z",
+    "on_market_checked_at": "2026-12-26T17:44:12Z",
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
     "appraised_value": "294610",
-    "owner_source": "county clerk foreclosure list address + county appraisal record"
+    "owner_source": "county clerk foreclosure list address + county appraisal record",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 278272,
+    "arv_status": "SOLD",
+    "arv_sqft": 1824,
+    "arv_fetched_at": "2026-12-26T17:44:12Z"
   },
   {
     "type": "NOF",
@@ -11540,12 +11588,18 @@
       }
     ],
     "appr_trend": "flat",
-    "on_market_checked_at": "2026-10-22T23:11:38Z",
+    "on_market_checked_at": "2026-12-26T17:44:15Z",
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
     "appraised_value": "310460",
-    "owner_source": "county clerk foreclosure list address + county appraisal record"
+    "owner_source": "county clerk foreclosure list address + county appraisal record",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 291000,
+    "arv_status": "SOLD",
+    "arv_sqft": 3011,
+    "arv_fetched_at": "2026-12-26T17:44:15Z"
   },
   {
     "type": "NOF",
@@ -11778,7 +11832,13 @@
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T15:18:35Z"
+    "on_market_checked_at": "2026-12-26T17:44:55Z",
+    "on_market": false,
+    "on_market_status": "CONTINGENT",
+    "arv_estimate": 112004,
+    "arv_status": "CONTINGENT",
+    "arv_sqft": 856,
+    "arv_fetched_at": "2026-12-26T17:44:55Z"
   },
   {
     "type": "NOF",
@@ -13392,7 +13452,13 @@
     "stacked": false,
     "score": 10,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-17T01:33:02Z"
+    "on_market_checked_at": "2026-12-26T17:46:16Z",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 190000,
+    "arv_status": "SOLD",
+    "arv_sqft": 816,
+    "arv_fetched_at": "2026-12-26T17:46:16Z"
   },
   {
     "type": "TAX",
@@ -13802,10 +13868,16 @@
     "appraised_value": "335000",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-16T14:55:58Z",
+    "on_market_checked_at": "2026-12-26T18:39:00Z",
     "stacked": false,
     "score": 9,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 356895,
+    "arv_status": "SOLD",
+    "arv_sqft": 1889,
+    "arv_fetched_at": "2026-12-26T18:39:00Z"
   },
   {
     "type": "NOF",
@@ -13920,7 +13992,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-16T14:56:15Z",
+    "on_market_checked_at": "2026-12-26T17:46:46Z",
     "stacked": false,
     "score": 9,
     "days_until_sale": 10
@@ -14336,10 +14408,16 @@
     "appraised_value": "117670",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-15T14:16:07Z",
+    "on_market_checked_at": "2026-12-26T17:47:22Z",
     "stacked": false,
     "score": 9,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 104000,
+    "arv_status": "SOLD",
+    "arv_sqft": 964,
+    "arv_fetched_at": "2026-12-26T17:47:22Z"
   },
   {
     "type": "NOF",
@@ -14516,7 +14594,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "FOR_RENT",
-    "on_market_checked_at": "2026-12-15T14:16:14Z",
+    "on_market_checked_at": "2026-12-26T17:47:26Z",
     "stacked": false,
     "score": 9,
     "days_until_sale": 10
@@ -14983,7 +15061,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-15T14:16:42Z",
+    "on_market_checked_at": "2026-12-26T17:48:56Z",
     "stacked": false,
     "score": 9,
     "days_until_sale": 10
@@ -15341,7 +15419,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-10T23:39:21Z",
+    "on_market_checked_at": "2026-12-26T17:49:29Z",
     "stacked": false,
     "score": 9,
     "days_until_sale": 10
@@ -15640,10 +15718,16 @@
     "appraised_value": "158000",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-07T15:12:37Z",
+    "on_market_checked_at": "2026-12-26T17:50:05Z",
     "stacked": false,
     "score": 9,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 155800,
+    "arv_status": "SOLD",
+    "arv_sqft": 1220,
+    "arv_fetched_at": "2026-12-26T17:50:05Z"
   },
   {
     "type": "NOF",
@@ -15696,10 +15780,16 @@
     "appraised_value": "630640",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-01T22:24:20Z",
+    "on_market_checked_at": "2026-12-26T18:41:45Z",
     "stacked": false,
     "score": 9,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 706326,
+    "arv_status": "SOLD",
+    "arv_sqft": 4161,
+    "arv_fetched_at": "2026-12-26T18:41:45Z"
   },
   {
     "type": "NOF",
@@ -16121,10 +16211,16 @@
     "appraised_value": "245110",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-11-24T20:52:06Z",
+    "on_market_checked_at": "2026-12-26T17:50:51Z",
     "stacked": false,
     "score": 9,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 255000,
+    "arv_status": "SOLD",
+    "arv_sqft": 1780,
+    "arv_fetched_at": "2026-12-26T17:50:51Z"
   },
   {
     "type": "NOF",
@@ -16428,10 +16524,16 @@
     "appraised_value": "305000",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-11-23T16:09:46Z",
+    "on_market_checked_at": "2026-12-26T18:42:09Z",
     "stacked": false,
     "score": 9,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 350900,
+    "arv_status": "SOLD",
+    "arv_sqft": 2765,
+    "arv_fetched_at": "2026-12-26T18:42:09Z"
   },
   {
     "type": "NOF",
@@ -16860,10 +16962,16 @@
     "appraised_value": "2929850",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-11-12T21:56:21Z",
+    "on_market_checked_at": "2026-12-26T17:51:46Z",
     "stacked": false,
     "score": 9,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "arv_estimate": 167000,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": 1132,
+    "arv_fetched_at": "2026-12-26T17:51:46Z"
   },
   {
     "type": "NOF",
@@ -18710,7 +18818,13 @@
     "appraised_value": "291090",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-04T18:59:48Z"
+    "on_market_checked_at": "2026-12-26T17:52:03Z",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 275657,
+    "arv_status": "SOLD",
+    "arv_sqft": 2226,
+    "arv_fetched_at": "2026-12-26T17:52:03Z"
   },
   {
     "type": "NOF",
@@ -18991,7 +19105,13 @@
     "stacked": false,
     "score": 9,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T15:18:34Z"
+    "on_market_checked_at": "2026-12-26T17:53:28Z",
+    "on_market": true,
+    "on_market_status": "PENDING",
+    "arv_estimate": 142866,
+    "arv_status": "PENDING",
+    "arv_sqft": 916,
+    "arv_fetched_at": "2026-12-26T17:53:28Z"
   },
   {
     "type": "NOF",
@@ -19109,7 +19229,13 @@
     "stacked": false,
     "score": 9,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T15:18:41Z"
+    "on_market_checked_at": "2026-12-26T17:53:38Z",
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "arv_estimate": 213971,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": null,
+    "arv_fetched_at": "2026-12-26T17:53:38Z"
   },
   {
     "type": "NOF",
@@ -19165,7 +19291,13 @@
     "stacked": false,
     "score": 9,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T15:18:43Z"
+    "on_market_checked_at": "2026-12-26T17:53:49Z",
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "arv_estimate": 227400,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": 1388,
+    "arv_fetched_at": "2026-12-26T17:53:49Z"
   },
   {
     "type": "NOF",
@@ -19281,7 +19413,13 @@
     "stacked": false,
     "score": 9,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T15:18:47Z"
+    "on_market_checked_at": "2026-12-26T17:54:18Z",
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "arv_estimate": 113000,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": 1085,
+    "arv_fetched_at": "2026-12-26T17:54:18Z"
   },
   {
     "type": "NOF",
@@ -20129,7 +20267,13 @@
     "stacked": false,
     "score": 9,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-16T22:44:28Z"
+    "on_market_checked_at": "2026-12-26T17:54:56Z",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 113600,
+    "arv_status": "SOLD",
+    "arv_sqft": 1131,
+    "arv_fetched_at": "2026-12-26T17:54:56Z"
   },
   {
     "type": "NOF",
@@ -20300,7 +20444,13 @@
     "stacked": false,
     "score": 9,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-16T22:44:46Z"
+    "on_market_checked_at": "2026-12-26T17:56:21Z",
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "arv_estimate": 291800,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": 1543,
+    "arv_fetched_at": "2026-12-26T17:56:21Z"
   },
   {
     "type": "NOF",
@@ -22800,7 +22950,13 @@
     "stacked": false,
     "score": 7,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-17T14:30:33Z"
+    "on_market_checked_at": "2026-12-26T18:47:18Z",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 188917,
+    "arv_status": "SOLD",
+    "arv_sqft": 1197,
+    "arv_fetched_at": "2026-12-26T18:47:18Z"
   },
   {
     "type": "NOF",
@@ -22914,7 +23070,13 @@
     "stacked": false,
     "score": 7,
     "days_until_sale": 10,
-    "on_market_checked_at": "2026-12-15T15:18:40Z"
+    "on_market_checked_at": "2026-12-26T18:47:39Z",
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "arv_estimate": 233581,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": 1068,
+    "arv_fetched_at": "2026-12-26T18:47:39Z"
   },
   {
     "type": "NOF",
@@ -23673,10 +23835,16 @@
     "appraised_value": "780000",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-10T18:31:51Z",
+    "on_market_checked_at": "2026-12-26T18:00:11Z",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 801000,
+    "arv_status": "SOLD",
+    "arv_sqft": 4614,
+    "arv_fetched_at": "2026-12-26T18:00:11Z"
   },
   {
     "type": "NOF",
@@ -23728,10 +23896,16 @@
     "appraised_value": "288360",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-10T05:46:18Z",
+    "on_market_checked_at": "2026-12-26T18:01:11Z",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 239000,
+    "arv_status": "SOLD",
+    "arv_sqft": 1792,
+    "arv_fetched_at": "2026-12-26T18:01:11Z"
   },
   {
     "type": "NOF",
@@ -23902,10 +24076,16 @@
     "appraised_value": "104610",
     "annual_taxes": "",
     "land_value": "",
-    "on_market_checked_at": "2026-12-10T05:46:23Z",
+    "on_market_checked_at": "2026-12-26T18:48:16Z",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 10
+    "days_until_sale": 10,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "arv_estimate": 135000,
+    "arv_status": "SOLD",
+    "arv_sqft": 944,
+    "arv_fetched_at": "2026-12-26T18:48:16Z"
   },
   {
     "type": "NOF",
