@@ -1,4 +1,4 @@
-name: Purge Past Auctions + Deploy
+name: Deploy dashboard (no date-based removal)
 
 on:
   workflow_dispatch:
@@ -27,8 +27,8 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run purge script
-        run: python scraper/purge_past_auctions.py
+      - name: Keep user-removed leads out
+        run: python scraper/removed.py
 
       - name: Commit updated records.json
         run: |
