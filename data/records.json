@@ -30291,7 +30291,7 @@
     "mail_addr": "7719 PARAISO CIR BOERNE, TX 78015-4817",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200152",
     "ps_doc_id": "",
     "year": "2026",
@@ -30304,7 +30304,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE",
       "LONG HELD"
     ],
@@ -30351,7 +30350,7 @@
     "mail_addr": "5414 COLEBROOK DR SAN ANTONIO, TX 78228-1815",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200148",
     "ps_doc_id": "",
     "year": "2026",
@@ -30365,7 +30364,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE",
       "LONG HELD"
     ],
@@ -30412,7 +30410,7 @@
     "mail_addr": "16719 QUARTETT LN SAN ANTONIO, TX 78266-1722",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200146",
     "ps_doc_id": "",
     "year": "2026",
@@ -30425,7 +30423,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE",
       "LONG HELD"
     ],
@@ -30472,7 +30469,7 @@
     "mail_addr": "11439 LUCKEY LEDGE SAN ANTONIO, TX 78252-2343",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200145",
     "ps_doc_id": "",
     "year": "2026",
@@ -30485,7 +30482,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE",
       "LONG HELD"
     ],
@@ -30532,7 +30528,7 @@
     "mail_addr": "12607 SHORELINE DR SAN ANTONIO, TX 78254",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200144",
     "ps_doc_id": "",
     "year": "2026",
@@ -30546,7 +30542,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -30592,7 +30587,7 @@
     "mail_addr": "3046 QUAKERTOWN DR SAN ANTONIO, TX 78230-3466",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200141",
     "ps_doc_id": "",
     "year": "2026",
@@ -30606,7 +30601,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE",
       "LONG HELD"
     ],
@@ -30653,7 +30647,7 @@
     "mail_addr": "VERA LUCIA L/E 1539 BEAUCHAMP ST SAN ANTONIO, TX 78213-1211",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200136",
     "ps_doc_id": "",
     "year": "2026",
@@ -30667,7 +30661,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE",
       "LONG HELD"
     ],
@@ -30714,7 +30707,7 @@
     "mail_addr": "5157 BLANCO RD BLDG E SAN ANTONIO, TX 78216-7005",
     "absentee": true,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200134",
     "ps_doc_id": "",
     "year": "2026",
@@ -30729,7 +30722,6 @@
     "flags": [
       "ABSENTEE",
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -30775,7 +30767,7 @@
     "mail_addr": "11118 EVENING BELL SAN ANTONIO, TX 78245",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200129",
     "ps_doc_id": "",
     "year": "2026",
@@ -30788,7 +30780,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -30834,7 +30825,7 @@
     "mail_addr": "5515 INDIAN PIPE ST SAN ANTONIO, TX 78242",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200128",
     "ps_doc_id": "",
     "year": "2026",
@@ -30847,7 +30838,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -31566,7 +31556,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:31Z",
+    "on_market_checked_at": "2026-12-30T19:47:35Z",
     "arv_estimate": 282000,
     "arv_status": "SOLD",
     "arv_sqft": 2658,
@@ -31624,7 +31614,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:33Z",
+    "on_market_checked_at": "2026-12-30T19:47:37Z",
     "arv_estimate": 347200,
     "arv_status": "SOLD",
     "arv_sqft": 2656,
@@ -32391,7 +32381,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:50Z",
+    "on_market_checked_at": "2026-12-30T19:47:38Z",
     "arv_estimate": 316414,
     "arv_status": "SOLD",
     "arv_sqft": 1878,
@@ -32451,7 +32441,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:52Z",
+    "on_market_checked_at": "2026-12-30T19:47:40Z",
     "arv_estimate": 164582,
     "arv_status": "SOLD",
     "arv_sqft": 1046,
@@ -32510,7 +32500,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:54Z",
+    "on_market_checked_at": "2026-12-30T19:47:42Z",
     "arv_estimate": 222590,
     "arv_status": "SOLD",
     "arv_sqft": 1410,
@@ -33591,7 +33581,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "FOR_RENT",
-    "on_market_checked_at": "2026-12-23T15:20:55Z",
+    "on_market_checked_at": "2026-12-30T19:47:43Z",
     "arv_estimate": 583226,
     "arv_status": "FOR_SALE",
     "arv_sqft": 1659,
@@ -33650,7 +33640,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:57Z",
+    "on_market_checked_at": "2026-12-30T19:47:45Z",
     "arv_estimate": 143400,
     "arv_status": "SOLD",
     "arv_sqft": 1184,
@@ -33710,7 +33700,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:59Z",
+    "on_market_checked_at": "2026-12-30T19:47:47Z",
     "arv_estimate": 186139,
     "arv_status": "SOLD",
     "arv_sqft": 1182,
@@ -35368,7 +35358,7 @@
     "mail_addr": "1807 SANTA BARBARA SAN ANTONIO, TX 78201-4008",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200143",
     "ps_doc_id": "",
     "year": "2026",
@@ -35381,7 +35371,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -35427,7 +35416,7 @@
     "mail_addr": "5338 PIRATE CV SAN ANTONIO, TX 78242",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200137",
     "ps_doc_id": "",
     "year": "2026",
@@ -35441,7 +35430,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -35487,7 +35475,7 @@
     "mail_addr": "3418 GLACIER LK SAN ANTONIO, TX 78222-3341",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200135",
     "ps_doc_id": "",
     "year": "2026",
@@ -35501,7 +35489,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -35547,7 +35534,7 @@
     "mail_addr": "3428 ONION CREEK SAN ANTONIO, TX 78245",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200132",
     "ps_doc_id": "",
     "year": "2026",
@@ -35561,7 +35548,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -35607,7 +35593,7 @@
     "mail_addr": "7223 ALDEBARAN SUN SAN ANTONIO, TX 78252",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200127",
     "ps_doc_id": "",
     "year": "2026",
@@ -35620,7 +35606,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -35878,7 +35863,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:29Z",
+    "on_market_checked_at": "2026-12-30T19:47:48Z",
     "arv_estimate": 348000,
     "arv_status": "SOLD",
     "arv_sqft": 1923,
@@ -46678,7 +46663,7 @@
     "mail_addr": "8614 NORWICH DRIVE SAN ANTONIO, TX 78217",
     "absentee": true,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200151",
     "ps_doc_id": "",
     "year": "2026",
@@ -46693,7 +46678,6 @@
     "flags": [
       "ABSENTEE",
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -46733,7 +46717,7 @@
     "mail_addr": "1822 EDISON DR SAN ANTONIO, TX 78201",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200142",
     "ps_doc_id": "",
     "year": "2026",
@@ -46747,7 +46731,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -46793,7 +46776,7 @@
     "mail_addr": "CHRISTINA ANN 222118 NAVASOTA CIRCLE SAN ANTONIO, TX 78259",
     "absentee": true,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200126",
     "ps_doc_id": "",
     "year": "2026",
@@ -46807,7 +46790,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "ABSENTEE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -47061,7 +47043,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:19:39Z",
+    "on_market_checked_at": "2026-12-30T19:47:50Z",
     "arv_estimate": 230746,
     "arv_status": "SOLD",
     "arv_sqft": 1465,
@@ -47227,7 +47209,7 @@
     "land_value": "",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-23T15:20:21Z",
+    "on_market_checked_at": "2026-12-30T19:47:51Z",
     "arv_estimate": 193792,
     "arv_status": "SOLD",
     "arv_sqft": 1247,
@@ -47286,7 +47268,7 @@
     "land_value": "",
     "on_market": true,
     "on_market_status": "FOR_SALE",
-    "on_market_checked_at": "2026-12-23T15:20:28Z",
+    "on_market_checked_at": "2026-12-30T19:47:53Z",
     "arv_estimate": 224789,
     "arv_status": "FOR_SALE",
     "arv_sqft": 1171,
@@ -52272,7 +52254,7 @@
     "land_value": "329360.0",
     "on_market": false,
     "on_market_status": "SOLD",
-    "on_market_checked_at": "2026-12-15T15:19:26Z",
+    "on_market_checked_at": "2026-12-30T19:47:55Z",
     "arv_estimate": 248000,
     "arv_status": "SOLD",
     "arv_sqft": 1672,
@@ -52328,7 +52310,7 @@
     "land_value": "2771810.0",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-15T15:19:27Z",
+    "on_market_checked_at": "2026-12-30T19:47:56Z",
     "arv_estimate": 120000,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 896,
@@ -52383,7 +52365,7 @@
     "ghl_id": "s15QacuIDgKw6u65xVgQ",
     "on_market": false,
     "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-15T15:19:29Z",
+    "on_market_checked_at": "2026-12-30T19:47:58Z",
     "arv_estimate": 154700,
     "arv_status": "OFF_MARKET",
     "arv_sqft": 856,
@@ -84252,7 +84234,7 @@
     "mail_addr": "1619 OPAL WAY SAN ANTONIO, TX 78245",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200153",
     "ps_doc_id": "",
     "year": "2026",
@@ -84265,7 +84247,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84311,7 +84292,7 @@
     "mail_addr": "967 CRYSTAL SAN ANTONIO, TX 78211",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200150",
     "ps_doc_id": "",
     "year": "2026",
@@ -84324,7 +84305,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84370,7 +84350,7 @@
     "mail_addr": "9135 PORT VICTORIA ST SAN ANTONIO, TX 78242",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200149",
     "ps_doc_id": "",
     "year": "2026",
@@ -84383,7 +84363,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84429,7 +84408,7 @@
     "mail_addr": "13026 GORDONS KNL SAN ANTONIO, TX 78253",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200147",
     "ps_doc_id": "",
     "year": "2026",
@@ -84442,7 +84421,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84488,7 +84466,7 @@
     "mail_addr": "1041 DENVER BLVD SAN ANTONIO, TX 78210",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200139",
     "ps_doc_id": "",
     "year": "2026",
@@ -84501,7 +84479,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84541,7 +84518,7 @@
     "mail_addr": "14535 SWEET CLOVER SAN ANTONIO, TX 78253",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200131",
     "ps_doc_id": "",
     "year": "2026",
@@ -84554,7 +84531,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84600,7 +84576,7 @@
     "mail_addr": "9435 VICTORY ROW SAN ANTONIO, TX 78254",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200130",
     "ps_doc_id": "",
     "year": "2026",
@@ -84614,7 +84590,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84660,7 +84635,7 @@
     "mail_addr": "25811 JOYEUX SAN ANTONIO, TX 78260",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200125",
     "ps_doc_id": "",
     "year": "2026",
@@ -84673,7 +84648,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84719,7 +84693,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": true,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200122",
     "ps_doc_id": "",
     "year": "2026",
@@ -84733,7 +84707,6 @@
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
       "DUPLICATE",
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84754,7 +84727,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 33
+    "days_until_sale": 33,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-30T19:47:18Z",
+    "arv_estimate": 314000,
+    "arv_status": "SOLD",
+    "arv_sqft": 2535,
+    "arv_fetched_at": "2026-12-30T19:47:18Z"
   },
   {
     "type": "NOF",
@@ -84763,7 +84743,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200121",
     "ps_doc_id": "",
     "year": "2026",
@@ -84776,7 +84756,6 @@
     "sale_date": "02/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -84797,7 +84776,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 33
+    "days_until_sale": 33,
+    "on_market": false,
+    "on_market_status": "OFF_MARKET",
+    "on_market_checked_at": "2026-12-30T19:47:20Z",
+    "arv_estimate": 473070,
+    "arv_status": "OFF_MARKET",
+    "arv_sqft": 3401,
+    "arv_fetched_at": "2026-12-30T19:47:20Z"
   },
   {
     "type": "NOF",
@@ -87359,7 +87345,7 @@
     "mail_addr": "330 COMO ST SAN ANTONIO, TX 78220",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200140",
     "ps_doc_id": "",
     "year": "2026",
@@ -87372,7 +87358,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87418,7 +87403,7 @@
     "mail_addr": "10104 ABRAMS VW CONVERSE, TX 78109",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200138",
     "ps_doc_id": "",
     "year": "2026",
@@ -87431,7 +87416,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87477,7 +87461,7 @@
     "mail_addr": "2219 WESTMOOR ST SAN ANTONIO, TN 78227",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200133",
     "ps_doc_id": "",
     "year": "2026",
@@ -87490,7 +87474,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87536,7 +87519,7 @@
     "mail_addr": "11519 ESCOBAR RD SAN ANTONIO, TX 78253",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200124",
     "ps_doc_id": "",
     "year": "2026",
@@ -87549,7 +87532,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87579,7 +87561,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "on_market_checked_at": "2026-12-30T19:47:21Z",
+    "arv_estimate": 438643,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": 2612,
+    "arv_fetched_at": "2026-12-30T19:47:21Z"
   },
   {
     "type": "NOF",
@@ -87588,7 +87577,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200120",
     "ps_doc_id": "",
     "year": "2026",
@@ -87601,7 +87590,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87622,7 +87610,8 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market_checked_at": "2026-12-30T19:47:23Z"
   },
   {
     "type": "NOF",
@@ -87631,7 +87620,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200119",
     "ps_doc_id": "",
     "year": "2026",
@@ -87644,7 +87633,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87665,7 +87653,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market": false,
+    "on_market_status": "OFF_MARKET",
+    "on_market_checked_at": "2026-12-30T19:47:25Z",
+    "arv_estimate": 250500,
+    "arv_status": "OFF_MARKET",
+    "arv_sqft": 1520,
+    "arv_fetched_at": "2026-12-30T19:47:25Z"
   },
   {
     "type": "NOF",
@@ -87674,7 +87669,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200118",
     "ps_doc_id": "",
     "year": "2026",
@@ -87687,7 +87682,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87708,7 +87702,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "on_market_checked_at": "2026-12-30T19:47:27Z",
+    "arv_estimate": 314200,
+    "arv_status": "FOR_SALE",
+    "arv_sqft": 2223,
+    "arv_fetched_at": "2026-12-30T19:47:27Z"
   },
   {
     "type": "NOF",
@@ -87717,7 +87718,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200117",
     "ps_doc_id": "",
     "year": "2026",
@@ -87730,7 +87731,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87751,7 +87751,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-30T19:47:28Z",
+    "arv_estimate": 273300,
+    "arv_status": "SOLD",
+    "arv_sqft": 1651,
+    "arv_fetched_at": "2026-12-30T19:47:28Z"
   },
   {
     "type": "NOF",
@@ -87760,7 +87767,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200116",
     "ps_doc_id": "",
     "year": "2026",
@@ -87773,7 +87780,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87794,7 +87800,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-30T19:47:30Z",
+    "arv_estimate": 262000,
+    "arv_status": "SOLD",
+    "arv_sqft": 1760,
+    "arv_fetched_at": "2026-12-30T19:47:30Z"
   },
   {
     "type": "NOF",
@@ -87803,7 +87816,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200115",
     "ps_doc_id": "",
     "year": "2026",
@@ -87816,7 +87829,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "HAS SALE DATE"
     ],
     "source": "publicsearch",
@@ -87837,7 +87849,14 @@
     "land_value": "",
     "stacked": false,
     "score": 7,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-30T19:47:32Z",
+    "arv_estimate": 307000,
+    "arv_status": "SOLD",
+    "arv_sqft": 2857,
+    "arv_fetched_at": "2026-12-30T19:47:32Z"
   },
   {
     "type": "NOF",
@@ -97769,7 +97788,7 @@
     "mail_addr": "",
     "absentee": false,
     "duplicate": false,
-    "is_new": true,
+    "is_new": false,
     "doc_number": "20270200123",
     "ps_doc_id": "",
     "year": "2026",
@@ -97782,7 +97801,6 @@
     "sale_date": "03/02/2027",
     "run_ts": "2026-12-30T15:55:02Z",
     "flags": [
-      "NEW",
       "NO OWNER",
       "HAS SALE DATE"
     ],
@@ -97801,7 +97819,14 @@
     "appr_trend": "",
     "stacked": false,
     "score": 4,
-    "days_until_sale": 61
+    "days_until_sale": 61,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-30T19:47:33Z",
+    "arv_estimate": 266885,
+    "arv_status": "SOLD",
+    "arv_sqft": 1794,
+    "arv_fetched_at": "2026-12-30T19:47:33Z"
   },
   {
     "doc_number": "20260239574",
