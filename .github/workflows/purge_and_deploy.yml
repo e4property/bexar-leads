@@ -60,6 +60,10 @@ jobs:
             gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id" || true
           done
 
+      # Counts-only file the website auction page reads; built here too so a publish-only run does not drop it.
+      - name: Build public site stats (counts only)
+        run: python scraper/site_stats.py || true
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
